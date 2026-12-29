@@ -1,1 +1,3 @@
-https://www.nfcdex.com/* https://nfcdex.com/:splat 301
+# Cloudflare Pages _redirects only handles path redirects, not domain-level redirects.
+# Set up www.nfcdex.com -> nfcdex.com as a Redirect Rule in the Cloudflare dashboard:
+# Rules > Redirect Rules > Create rule (hostname equals www.nfcdex.com, 301 to https://nfcdex.com, keep path and query).
