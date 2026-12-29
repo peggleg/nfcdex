@@ -106,9 +106,10 @@ The repo is designed for a Git-connected [Cloudflare Pages](https://pages.cloudf
 
 Then:
 
-1. Add custom domains `nfcdex.com` (and `www.nfcdex.com`, redirected to the apex by `public/_redirects`; if Cloudflare's domain-level redirect isn't picked up from `_redirects`, set a Redirect Rule from `www` to apex in the dashboard).
-2. Enable **Always Use HTTPS** (and optionally HSTS / DNSSEC in the Cloudflare dashboard).
-3. That's it. `public/_headers` sets basic security headers, immutable caching for `/_astro/*`, a week's cache for `/images/*`, and CORS for `/api/*`.
+1. In the Pages project, go to **Custom domains** and add `nfcdex.com` (and `www.nfcdex.com` if you want the www address to exist). Cloudflare creates the DNS records automatically because the domain is a zone on the same account.
+2. Redirect `www` to the apex with a zone-level Redirect Rule (**Rules > Redirect Rules > Create rule**): hostname equals `www.nfcdex.com` → 301 to `https://nfcdex.com`, keeping path and query. Pages `_redirects` cannot do domain-level redirects, which is why this lives in the zone.
+3. Enable **Always Use HTTPS** (and optionally HSTS / DNSSEC in the Cloudflare dashboard).
+4. That's it. `public/_headers` sets basic security headers, immutable caching for `/_astro/*`, a week's cache for `/images/*`, and CORS for `/api/*`.
 
 Tag URLs to write: `https://nfcdex.com/dinos/<slug>/` (with trailing slash). Write tags only once the production URL is live.
 
