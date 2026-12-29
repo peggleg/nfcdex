@@ -1,0 +1,362 @@
+{
+  "t-rex": {
+    "title": "Rjpalmer tyrannosaurusrex (white background).jpg",
+    "author": "RJPalmerArt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rjpalmer_tyrannosaurusrex_(white_background).jpg",
+    "width": 960,
+    "height": 446,
+    "caption": "Life reconstruction of a T. rex"
+  },
+  "triceratops": {
+    "title": "Triceratops horridus 2.jpg",
+    "author": "Antonio Rares Mihaila",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triceratops_horridus_2.jpg",
+    "width": 960,
+    "height": 536,
+    "caption": "Life reconstruction of Triceratops horridus"
+  },
+  "stegosaurus": {
+    "title": "Stegosaurus stenops Life Reconstruction.png",
+    "author": "Fred Wierum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+    "width": 960,
+    "height": 464,
+    "caption": "Life reconstruction of Stegosaurus stenops"
+  },
+  "brachiosaurus": {
+    "title": "Brachiosaurus althi.jpg",
+    "author": "Levi bernardo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_althi.jpg",
+    "width": 960,
+    "height": 618,
+    "caption": "Life reconstruction of Brachiosaurus"
+  },
+  "ankylosaurus": {
+    "title": "Ankylosaurus magniventris reconstruction.png",
+    "author": "Emily Willoughby",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_magniventris_reconstruction.png",
+    "width": 960,
+    "height": 434,
+    "caption": "Life reconstruction of Ankylosaurus magniventris"
+  },
+  "velociraptor": {
+    "title": "The christmas velociraptor by durbed.jpg",
+    "author": "Durbed",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_christmas_velociraptor_by_durbed.jpg",
+    "width": 960,
+    "height": 451,
+    "caption": "Life reconstruction of Velociraptor"
+  },
+  "spinosaurus": {
+    "title": "S. aegyptiacus eating a R. tuberculatus. Life restoration.png",
+    "author": "Brondon Bobah",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S._aegyptiacus_eating_a_R._tuberculatus._Life_restoration.png",
+    "width": 960,
+    "height": 540,
+    "caption": "Spinosaurus catching a fish"
+  },
+  "parasaurolophus": {
+    "title": "Parasaurolophus walkeri.png",
+    "author": "Leandra Walters, Phil Senter & James H. Robins",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri.png",
+    "width": 960,
+    "height": 436,
+    "caption": "Life reconstruction of Parasaurolophus walkeri"
+  },
+  "pteranodon": {
+    "title": "202009 Pteranodon longiceps.png",
+    "author": "DataBase Center for Life Science (DBCLS)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:202009_Pteranodon_longiceps.png",
+    "width": 960,
+    "height": 1358,
+    "caption": "Life reconstruction of Pteranodon longiceps"
+  },
+  "plesiosaurus": {
+    "title": "Plesiosaurus 3DB.jpg",
+    "author": "Dmitry Bogdanov",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_3DB.jpg",
+    "width": 960,
+    "height": 686,
+    "caption": "Plesiosaurus swimming underwater"
+  },
+  "pachycephalosaurus": {
+    "title": "Pachycephalosaurus Reconstruction.jpg",
+    "author": "Fred Wierum",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg",
+    "width": 960,
+    "height": 576,
+    "caption": "Life reconstruction of Pachycephalosaurus"
+  },
+  "dilophosaurus": {
+    "title": "Dilophosaurus 039AD.JPG",
+    "author": "Conty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_039AD.JPG",
+    "width": 960,
+    "height": 515,
+    "caption": "Life reconstruction of Dilophosaurus"
+  },
+  "carnotaurus": {
+    "title": "Carnotaurus life restoration (mirrored).jpg",
+    "author": "Lida Xing and Yi Liu",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnotaurus_life_restoration_(mirrored).jpg",
+    "width": 960,
+    "height": 864,
+    "caption": "Life reconstruction of Carnotaurus"
+  },
+  "therizinosaurus": {
+    "title": "Therizinosaurus Restoration.png",
+    "author": "PaleoNeolitic",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png",
+    "width": 960,
+    "height": 588,
+    "caption": "Life reconstruction of Therizinosaurus"
+  },
+  "iguanodon": {
+    "title": "Iguanodon bernissartensis (Davide Bonadonna).png",
+    "author": "Davide Bonadonna",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_bernissartensis_(Davide_Bonadonna).png",
+    "width": 960,
+    "height": 511,
+    "caption": "Life reconstruction of Iguanodon bernissartensis"
+  },
+  "allosaurus": {
+    "title": "Allosaurus fragilis illustration.jpg",
+    "author": "MakairodonX",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allosaurus_fragilis_illustration.jpg",
+    "width": 960,
+    "height": 502,
+    "caption": "Life reconstruction of Allosaurus fragilis"
+  },
+  "diplodocus": {
+    "title": "Diplodocus carnegii.jpg",
+    "author": "Fred Wierum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg",
+    "width": 960,
+    "height": 462,
+    "caption": "Life reconstruction of Diplodocus carnegii"
+  },
+  "kentrosaurus": {
+    "title": "Kentrosaurus 02.JPG",
+    "author": "Conty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_02.JPG",
+    "width": 960,
+    "height": 626,
+    "caption": "Life reconstruction of Kentrosaurus"
+  },
+  "styracosaurus": {
+    "title": "Styracosaurus dinosaur.png",
+    "author": "LadyofHats",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Styracosaurus_dinosaur.png",
+    "width": 960,
+    "height": 771,
+    "caption": "Life reconstruction of Styracosaurus"
+  },
+  "corythosaurus": {
+    "title": "Corythosaurus TD.png",
+    "author": "TotalDino",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corythosaurus_TD.png",
+    "width": 960,
+    "height": 343,
+    "caption": "Life reconstruction of Corythosaurus"
+  },
+  "mosasaurus": {
+    "title": "Mosasaurus hoffmanni life.jpg",
+    "author": "Jonagold2000",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmanni_life.jpg",
+    "width": 960,
+    "height": 372,
+    "caption": "Life reconstruction of Mosasaurus hoffmannii"
+  },
+  "ichthyosaurus": {
+    "title": "Ichthyosaurus anningae trio NT small.jpg",
+    "author": "Nobu Tamura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_anningae_trio_NT_small.jpg",
+    "width": 600,
+    "height": 450,
+    "caption": "A trio of Ichthyosaurus swimming"
+  },
+  "archaeopteryx": {
+    "title": "Archaeopteryx EF.jpg",
+    "author": "El fosilmaníaco",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_EF.jpg",
+    "width": 960,
+    "height": 717,
+    "caption": "Life reconstruction of Archaeopteryx"
+  },
+  "dimetrodon": {
+    "title": "Dimetrodon grandis 3D Model Reconstruction.png",
+    "author": "Max Bellomio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dimetrodon_grandis_3D_Model_Reconstruction.png",
+    "width": 960,
+    "height": 540,
+    "caption": "Life reconstruction of Dimetrodon grandis"
+  },
+  "velociraptor-feathered": {
+    "title": "Velociraptor Restoration.png",
+    "author": "Fred Wierum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+    "width": 960,
+    "height": 589,
+    "caption": "Feathered life reconstruction of Velociraptor"
+  },
+  "quetzalcoatlus": {
+    "title": "Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png",
+    "author": "Mark Witton and Darren Naish",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_a_group_of_giant_azhdarchids,_Quetzalcoatlus_northropi,_foraging_on_a_Cretaceous_fern_prairie.png",
+    "width": 960,
+    "height": 730,
+    "caption": "A group of Quetzalcoatlus foraging on the ground"
+  },
+  "baryonyx": {
+    "title": "Baryonyx 5002.JPG",
+    "author": "Conty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baryonyx_5002.JPG",
+    "width": 960,
+    "height": 472,
+    "caption": "Life reconstruction of Baryonyx"
+  },
+  "ceratosaurus": {
+    "title": "Cerato. nasicornis PUT 500.JPG",
+    "author": "Conty",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerato._nasicornis_PUT_500.JPG",
+    "width": 960,
+    "height": 623,
+    "caption": "Life reconstruction of Ceratosaurus nasicornis"
+  },
+  "amargasaurus": {
+    "title": "Amargasaurus Reconstruction Fred Wierum.png",
+    "author": "Fred Wierum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png",
+    "width": 960,
+    "height": 445,
+    "caption": "Life reconstruction of Amargasaurus"
+  },
+  "protostega": {
+    "title": "Protostega gigas.jpg",
+    "author": "Dmitry Bogdanov",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Protostega_gigas.jpg",
+    "width": 960,
+    "height": 694,
+    "caption": "Illustration of Protostega gigas"
+  },
+  "deinosuchus": {
+    "title": "Deinosuchus illustration Andrey Atuchin.jpg",
+    "author": "Andrey Atuchin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deinosuchus_illustration_Andrey_Atuchin.jpg",
+    "width": 960,
+    "height": 242,
+    "caption": "Life reconstruction of Deinosuchus"
+  },
+  "dunkleosteus": {
+    "title": "Dunkleosteus marsaisi life restorations.jpg",
+    "author": "ДиБгд",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunkleosteus_marsaisi_life_restorations.jpg",
+    "width": 960,
+    "height": 640,
+    "caption": "Life reconstruction of Dunkleosteus"
+  },
+  "coelophysis": {
+    "title": "Coelophysis bauri illustration.jpg",
+    "author": "MakairodonX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelophysis_bauri_illustration.jpg",
+    "width": 960,
+    "height": 449,
+    "caption": "Life reconstruction of Coelophysis bauri"
+  },
+  "oviraptor": {
+    "title": "Oviraptor Restoration.png",
+    "author": "PaleoNeolitic",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+    "width": 960,
+    "height": 661,
+    "caption": "Life reconstruction of Oviraptor"
+  },
+  "pachyrhinosaurus": {
+    "title": "Pachyrhinosaurus TD.png",
+    "author": "TotalDino",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_TD.png",
+    "width": 960,
+    "height": 443,
+    "caption": "Life reconstruction of Pachyrhinosaurus"
+  },
+  "titanoboa": {
+    "title": "Titanoboa NT.jpg",
+    "author": "Nobu Tamura",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanoboa_NT.jpg",
+    "width": 600,
+    "height": 363,
+    "caption": "Life reconstruction of Titanoboa"
+  }
+}

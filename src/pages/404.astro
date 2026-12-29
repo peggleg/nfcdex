@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DinoCard from '../components/DinoCard.astro';
+import { getDino } from '../lib/content';
+
+const pals = ['triceratops', 'stegosaurus', 'pteranodon'].map((slug) => getDino(slug));
+---
+
+<BaseLayout
+  title="Page not found | NFCdex"
+  description="This page is still hiding in its egg. Head back to NFCdex to meet the dinosaurs."
+>
+  <section class="lost">
+    <div class="wrap lost__inner">
+      <div class="lost__egg" aria-hidden="true">🥚</div>
+      <p class="eyebrow">404 — page not found</p>
+      <h1>This dino is still hiding in its egg!</h1>
+      <p class="lost__text">
+        We couldn’t find that page. Maybe it hasn’t hatched yet. Try tapping back to the herd instead.
+      </p>
+      <div class="lost__actions">
+        <a class="btn btn--primary" href="/dinos/">Meet the dinosaurs <span aria-hidden="true">→</span></a>
+        <a class="btn" href="/">Back to home</a>
+      </div>
+
+      <div class="lost__pals">
+        <h2>While you’re here, say hello to…</h2>
+        <div class="dino-grid lost__grid">
+          {pals.map((dino) => <DinoCard dino={dino} />)}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .lost {
+    padding: clamp(2rem, 5vw, 3.5rem) 0 0;
+  }
+
+  .lost__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .lost__egg {
+    display: grid;
+    place-items: center;
+    width: 132px;
+    height: 132px;
+    margin-bottom: 1.4rem;
+    border: var(--border);
+    border-radius: 50%;
+    background: var(--sun-soft);
+    box-shadow: var(--shadow-card);
+    font-size: 4.1rem;
+    line-height: 1;
+    animation: wiggle 3.4s ease-in-out infinite;
+  }
+
+  .lost h1 {
+    max-width: 15ch;
+    font-size: clamp(2.3rem, 5.5vw, 4rem);
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+  }
+
+  .lost__text {
+    max-width: 46ch;
+    margin-top: 1rem;
+    color: var(--ink-soft);
+    font-size: 1.08rem;
+    font-weight: 600;
+  }
+
+  .lost__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-top: 1.5rem;
+  }
+
+  .lost__pals {
+    width: 100%;
+    margin-top: clamp(2.8rem, 5vw, 4rem);
+  }
+
+  .lost__pals h2 {
+    margin-bottom: 1.2rem;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+  }
+
+  .lost__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @media (max-width: 900px) {
+    .lost__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 620px) {
+    .lost__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>

@@ -1,0 +1,501 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DinoCard from '../../components/DinoCard.astro';
+import { sections, getDinosForSection } from '../../lib/content';
+
+export function getStaticPaths() {
+  return Object.keys(sections).map((section) => ({ params: { section } }));
+}
+
+const sectionSlug = Astro.params.section as string;
+const section = sections[sectionSlug];
+const items = getDinosForSection(sectionSlug);
+const total = items.length;
+---
+
+<BaseLayout
+  title={`${section.headline} — ${section.title} | NFCdex`}
+  description={section.blurb}
+  active="dinos"
+>
+  <section class="collection">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">{section.title}</span>
+      </nav>
+
+      <header class="collection__head">
+        <div>
+          <p class="eyebrow">{section.collection} · {total} explorers</p>
+          <h1 class="collection__title">{section.headline}</h1>
+          <p class="collection__blurb">{section.blurb}</p>
+          <p class="collection__hint">
+            <span class="collection__hintbadge" aria-hidden="true">🤫</span>
+            <span>
+              Psst — some of these prehistoric pals aren't true dinosaurs. Look for the
+              <strong>“Not a dino!”</strong> sticker on their card to find out who.
+            </span>
+          </p>
+        </div>
+        <div class="stamp" aria-hidden="true">
+          <span class="stamp__emoji">{section.emoji}</span>
+          <span class="stamp__num">{total}</span>
+          <span class="stamp__label">pals to meet</span>
+        </div>
+      </header>
+
+      <div class="controls" role="search" aria-label="Find a dinosaur">
+        <div class="controls__top">
+          <div class="searchbox">
+            <label class="controls__label" for="dino-search">Search by name</label>
+            <div class="searchbox__field">
+              <span class="searchbox__icon" aria-hidden="true">🔍</span>
+              <input
+                id="dino-search"
+                type="search"
+                name="q"
+                placeholder="Try: rex, raptor, ceratops…"
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </div>
+          </div>
+          <button class="btn btn--primary btn--small surprise" type="button" id="surprise-btn">
+            <span aria-hidden="true">🎲</span> Surprise me!
+          </button>
+        </div>
+
+        <div class="controls__filters">
+          <div class="filter-group" role="group" aria-label="Filter by diet">
+            <span class="controls__label">What did they eat?</span>
+            <div class="chips">
+              <button class="chip" type="button" data-filter="diet" data-value="all" aria-pressed="true">All</button>
+              <button class="chip" type="button" data-filter="diet" data-value="Meat-eater" aria-pressed="false"><span aria-hidden="true">🥩</span> Meat-eater</button>
+              <button class="chip" type="button" data-filter="diet" data-value="Plant-eater" aria-pressed="false"><span aria-hidden="true">🌿</span> Plant-eater</button>
+              <button class="chip" type="button" data-filter="diet" data-value="Omnivore" aria-pressed="false"><span aria-hidden="true">🍽️</span> Omnivore</button>
+            </div>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter by time period">
+            <span class="controls__label">When did they live?</span>
+            <div class="chips">
+              <button class="chip" type="button" data-filter="when" data-value="all" aria-pressed="true">All times</button>
+              <button class="chip" type="button" data-filter="when" data-value="triassic" aria-pressed="false">Triassic</button>
+              <button class="chip" type="button" data-filter="when" data-value="jurassic" aria-pressed="false">Jurassic</button>
+              <button class="chip" type="button" data-filter="when" data-value="cretaceous" aria-pressed="false">Cretaceous</button>
+              <button class="chip" type="button" data-filter="when" data-value="other" aria-pressed="false">Before or after</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="controls__count" id="dino-count" aria-live="polite">
+          Showing {total} of {total} explorers
+        </p>
+      </div>
+
+      <h2 class="sr-only">All {section.title.toLowerCase()}</h2>
+      <div class="dino-grid collection__grid" id="dino-grid">
+        {items.map((dino) => <DinoCard dino={dino} />)}
+      </div>
+
+      <div class="empty" id="dino-empty" hidden>
+        <span class="empty__emoji" aria-hidden="true">🥚</span>
+        <h2>No dinos here — yet!</h2>
+        <p>Try a different name or clear the filters to see all {total} explorers.</p>
+        <button class="btn btn--small" type="button" id="clear-filters">Show all dinos</button>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const grid = document.getElementById('dino-grid');
+  const cards = grid ? Array.from(grid.querySelectorAll<HTMLElement>('[data-card]')) : [];
+  const search = document.getElementById('dino-search') as HTMLInputElement | null;
+  const count = document.getElementById('dino-count');
+  const empty = document.getElementById('dino-empty');
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.chip[data-filter]'));
+  const total = cards.length;
+
+  const state = { q: '', diet: 'all', when: 'all' };
+
+  const normalise = (value: string) =>
+    value
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .trim();
+
+  function apply() {
+    let shown = 0;
+    const q = normalise(state.q);
+    for (const card of cards) {
+      const name = card.dataset.name || '';
+      const dietOk = state.diet === 'all' || card.dataset.diet === state.diet;
+      const whenOk = state.when === 'all' || card.dataset.when === state.when;
+      const qOk = q === '' || name.includes(q);
+      const show = dietOk && whenOk && qOk;
+      card.hidden = !show;
+      if (show) shown += 1;
+    }
+    if (count) {
+      count.textContent = `Showing ${shown} of ${total} explorer${total === 1 ? '' : 's'}`;
+    }
+    if (empty) empty.hidden = shown !== 0;
+    if (grid) grid.hidden = shown === 0;
+  }
+
+  function setFilter(filter: string, value: string) {
+    if (filter === 'diet') state.diet = value;
+    if (filter === 'when') state.when = value;
+    for (const chip of chips) {
+      if (chip.dataset.filter === filter) {
+        chip.setAttribute('aria-pressed', chip.dataset.value === value ? 'true' : 'false');
+      }
+    }
+    apply();
+  }
+
+  chips.forEach((chip) => {
+    chip.addEventListener('click', () => setFilter(chip.dataset.filter as string, chip.dataset.value as string));
+  });
+
+  search?.addEventListener('input', () => {
+    state.q = search.value;
+    apply();
+  });
+
+  document.getElementById('surprise-btn')?.addEventListener('click', () => {
+    const pool = cards.filter((card) => !card.hidden);
+    const options = pool.length ? pool : cards;
+    const pick = options[Math.floor(Math.random() * options.length)] as HTMLAnchorElement | undefined;
+    if (pick?.href) window.location.href = pick.href;
+  });
+
+  document.getElementById('clear-filters')?.addEventListener('click', () => {
+    state.q = '';
+    state.diet = 'all';
+    state.when = 'all';
+    if (search) search.value = '';
+    for (const chip of chips) {
+      chip.setAttribute('aria-pressed', chip.dataset.value === 'all' ? 'true' : 'false');
+    }
+    apply();
+    search?.focus();
+  });
+</script>
+
+<style>
+  .collection {
+    padding: clamp(1.25rem, 3vw, 2.25rem) 0 0;
+  }
+
+  .crumbs {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: clamp(1.1rem, 3vw, 1.9rem);
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 4px;
+  }
+
+  .crumbs a:hover {
+    color: var(--ink);
+  }
+
+  .collection__head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+    margin-bottom: clamp(1.6rem, 3.5vw, 2.5rem);
+  }
+
+  .collection__title {
+    font-size: clamp(2.5rem, 5.5vw, 4.3rem);
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+  }
+
+  .collection__blurb {
+    max-width: 60ch;
+    margin-top: 1rem;
+    color: var(--ink-soft);
+    font-size: clamp(1.02rem, 1.3vw, 1.15rem);
+    font-weight: 600;
+  }
+
+  .collection__hint {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    max-width: 62ch;
+    margin-top: 1rem;
+    color: var(--ink-soft);
+    font-size: 0.93rem;
+    font-weight: 600;
+    line-height: 1.55;
+  }
+
+  .collection__hintbadge {
+    font-size: 1.1rem;
+  }
+
+  .collection__hint strong {
+    color: var(--ink);
+    font-weight: 800;
+  }
+
+  .stamp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 138px;
+    height: 138px;
+    border: var(--border);
+    border-radius: 50%;
+    background: var(--sun);
+    box-shadow: 0 6px 0 var(--ink);
+    transform: rotate(6deg);
+    line-height: 1;
+  }
+
+  .stamp__emoji {
+    font-size: 1.6rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .stamp__num {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 2.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .stamp__label {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.78rem;
+    margin-top: 0.15rem;
+  }
+
+  @media (max-width: 720px) {
+    .collection__head {
+      align-items: flex-start;
+    }
+
+    .stamp {
+      width: 92px;
+      height: 92px;
+      margin-top: 0.4rem;
+    }
+
+    .stamp__emoji {
+      font-size: 1.1rem;
+    }
+
+    .stamp__num {
+      font-size: 1.7rem;
+    }
+
+    .stamp__label {
+      font-size: 0.62rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .stamp {
+      display: none;
+    }
+  }
+
+  /* Controls */
+  .controls {
+    margin-bottom: clamp(1.4rem, 3vw, 2rem);
+    padding: 1.2rem 1.25rem 1.05rem;
+    border: var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .controls__top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.9rem 1rem;
+  }
+
+  .controls__label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .searchbox {
+    flex: 1 1 260px;
+  }
+
+  .searchbox__field {
+    position: relative;
+  }
+
+  .searchbox__icon {
+    position: absolute;
+    left: 0.95rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    pointer-events: none;
+  }
+
+  .searchbox input {
+    width: 100%;
+    min-height: 48px;
+    padding: 0.6rem 1rem 0.6rem 2.55rem;
+    border: var(--border);
+    border-radius: 999px;
+    background: var(--paper);
+    font-weight: 650;
+    font-size: 1rem;
+    line-height: 1.3;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
+  .searchbox input::placeholder {
+    color: var(--ink-faint);
+    font-weight: 600;
+  }
+
+  .searchbox input:focus-visible {
+    background: #fff;
+    outline-offset: 2px;
+  }
+
+  .surprise {
+    flex: none;
+    margin-bottom: 0.05rem;
+  }
+
+  .controls__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2.2rem;
+    margin-top: 1rem;
+    padding-top: 0.95rem;
+    border-top: 2px dashed rgba(31, 42, 55, 0.14);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    min-height: 40px;
+    padding: 0.35rem 0.85rem;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    background: var(--paper);
+    font-weight: 750;
+    font-size: 0.88rem;
+    line-height: 1.1;
+    transition:
+      transform 0.12s ease,
+      background-color 0.12s ease,
+      color 0.12s ease;
+  }
+
+  .chip:hover {
+    transform: translateY(-2px);
+    background: var(--sun-soft);
+  }
+
+  .chip[aria-pressed='true'] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .controls__count {
+    margin-top: 0.9rem;
+    color: var(--ink-soft);
+    font-size: 0.88rem;
+    font-weight: 700;
+  }
+
+  .empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 3rem 1.5rem;
+    border: 2px dashed rgba(31, 42, 55, 0.3);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    text-align: center;
+  }
+
+  .empty__emoji {
+    font-size: 3rem;
+    line-height: 1;
+  }
+
+  .empty h2 {
+    font-size: 1.6rem;
+  }
+
+  .empty p {
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+
+  .empty .btn {
+    margin-top: 0.6rem;
+  }
+
+  @media (max-width: 620px) {
+    .controls {
+      padding: 1rem 0.9rem 0.9rem;
+      border-radius: 22px;
+    }
+
+    .controls__filters {
+      gap: 0.9rem;
+    }
+
+    .chip {
+      min-height: 42px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.84rem;
+    }
+
+    .surprise {
+      flex: 1 1 auto;
+    }
+  }
+</style>

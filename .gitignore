@@ -1,0 +1,18 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# local scratch
+.tmp/
+.taste-skill/
+
+# environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db

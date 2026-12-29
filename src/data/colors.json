@@ -1,0 +1,218 @@
+{
+  "t-rex": {
+    "base": "#899f8c",
+    "tint": "#e2eee3",
+    "pop": "#77c582",
+    "deep": "#3e7a46"
+  },
+  "triceratops": {
+    "base": "#8199a7",
+    "tint": "#e2eaee",
+    "pop": "#77a8c5",
+    "deep": "#3e647a"
+  },
+  "stegosaurus": {
+    "base": "#ae9e7a",
+    "tint": "#eeebe2",
+    "pop": "#c5ad77",
+    "deep": "#7a683e"
+  },
+  "brachiosaurus": {
+    "base": "#99a49a",
+    "tint": "#e2eee3",
+    "pop": "#77c57e",
+    "deep": "#3e7a42"
+  },
+  "ankylosaurus": {
+    "base": "#a39385",
+    "tint": "#eee7e2",
+    "pop": "#c59a77",
+    "deep": "#7a593e"
+  },
+  "velociraptor": {
+    "base": "#b28f76",
+    "tint": "#efe7e1",
+    "pop": "#c89774",
+    "deep": "#7d573b"
+  },
+  "spinosaurus": {
+    "base": "#81a2a7",
+    "tint": "#e2edee",
+    "pop": "#77bac5",
+    "deep": "#3e717a"
+  },
+  "parasaurolophus": {
+    "base": "#989e89",
+    "tint": "#ebeee2",
+    "pop": "#aec577",
+    "deep": "#687a3e"
+  },
+  "pteranodon": {
+    "base": "#a9847e",
+    "tint": "#eee3e2",
+    "pop": "#c58277",
+    "deep": "#7a463e"
+  },
+  "plesiosaurus": {
+    "base": "#819ba6",
+    "tint": "#e2ebee",
+    "pop": "#77aec5",
+    "deep": "#3e687a"
+  },
+  "pachycephalosaurus": {
+    "base": "#a79788",
+    "tint": "#eee8e2",
+    "pop": "#c59d77",
+    "deep": "#7a5b3e"
+  },
+  "dilophosaurus": {
+    "base": "#9788a0",
+    "tint": "#eae2ee",
+    "pop": "#a877c5",
+    "deep": "#633e7a"
+  },
+  "carnotaurus": {
+    "base": "#ad827a",
+    "tint": "#eee4e2",
+    "pop": "#c58377",
+    "deep": "#7a473e"
+  },
+  "therizinosaurus": {
+    "base": "#8b9d9a",
+    "tint": "#e2eeec",
+    "pop": "#77c5b8",
+    "deep": "#3e7a70"
+  },
+  "iguanodon": {
+    "base": "#989d8a",
+    "tint": "#ebeee2",
+    "pop": "#afc577",
+    "deep": "#697a3e"
+  },
+  "allosaurus": {
+    "base": "#8293a6",
+    "tint": "#e2e8ee",
+    "pop": "#779cc5",
+    "deep": "#3e5a7a"
+  },
+  "diplodocus": {
+    "base": "#aa9584",
+    "tint": "#eee7e2",
+    "pop": "#c59a77",
+    "deep": "#7a583e"
+  },
+  "kentrosaurus": {
+    "base": "#aa857d",
+    "tint": "#eee4e2",
+    "pop": "#c58577",
+    "deep": "#7a483e"
+  },
+  "styracosaurus": {
+    "base": "#a28697",
+    "tint": "#eee2e9",
+    "pop": "#c577a6",
+    "deep": "#7a3e62"
+  },
+  "corythosaurus": {
+    "base": "#92a69e",
+    "tint": "#e2eee9",
+    "pop": "#77c5a6",
+    "deep": "#3e7a62"
+  },
+  "mosasaurus": {
+    "base": "#809fa8",
+    "tint": "#e2ecee",
+    "pop": "#77b4c5",
+    "deep": "#3e6d7a"
+  },
+  "ichthyosaurus": {
+    "base": "#98a5ae",
+    "tint": "#e2e9ee",
+    "pop": "#77a6c5",
+    "deep": "#3e627a"
+  },
+  "archaeopteryx": {
+    "base": "#ae9c79",
+    "tint": "#eeeae2",
+    "pop": "#c5aa77",
+    "deep": "#7a653e"
+  },
+  "dimetrodon": {
+    "base": "#909398",
+    "tint": "#e2e7ee",
+    "pop": "#7798c5",
+    "deep": "#3e577a"
+  },
+  "velociraptor-feathered": {
+    "base": "#7bacad",
+    "tint": "#e2eeee",
+    "pop": "#77c4c5",
+    "deep": "#3e797a"
+  },
+  "quetzalcoatlus": {
+    "base": "#af9079",
+    "tint": "#eee7e2",
+    "pop": "#c59977",
+    "deep": "#7a583e"
+  },
+  "baryonyx": {
+    "base": "#859ca3",
+    "tint": "#e2ebee",
+    "pop": "#77b3c5",
+    "deep": "#3e6c7a"
+  },
+  "ceratosaurus": {
+    "base": "#af7d79",
+    "tint": "#efe3e2",
+    "pop": "#c57d77",
+    "deep": "#7a423d"
+  },
+  "amargasaurus": {
+    "base": "#8c899f",
+    "tint": "#e3e2ee",
+    "pop": "#8277c5",
+    "deep": "#463e7a"
+  },
+  "protostega": {
+    "base": "#8b9d94",
+    "tint": "#e2eee8",
+    "pop": "#77c59d",
+    "deep": "#3e7a5b"
+  },
+  "deinosuchus": {
+    "base": "#99a087",
+    "tint": "#ebeee2",
+    "pop": "#afc577",
+    "deep": "#697a3e"
+  },
+  "dunkleosteus": {
+    "base": "#88989f",
+    "tint": "#e2eaee",
+    "pop": "#77acc5",
+    "deep": "#3e677a"
+  },
+  "coelophysis": {
+    "base": "#ae9797",
+    "tint": "#eee2e2",
+    "pop": "#c57977",
+    "deep": "#7a3f3e"
+  },
+  "oviraptor": {
+    "base": "#a7808f",
+    "tint": "#eee2e6",
+    "pop": "#c57794",
+    "deep": "#7a3e54"
+  },
+  "pachyrhinosaurus": {
+    "base": "#ac9d7c",
+    "tint": "#eeeae2",
+    "pop": "#c5ac77",
+    "deep": "#7a673e"
+  },
+  "titanoboa": {
+    "base": "#7dab99",
+    "tint": "#e2eeea",
+    "pop": "#77c5a7",
+    "deep": "#3e7a63"
+  }
+}

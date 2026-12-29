@@ -1,0 +1,47 @@
+---
+import { Image } from 'astro:assets';
+import type { Dino } from '../lib/content';
+import { dietEmoji, getSwatch } from '../lib/content';
+import { modelImage } from '../lib/images';
+
+interface Props {
+  dino: Dino;
+  eager?: boolean;
+}
+const { dino, eager = false } = Astro.props;
+const swatch = getSwatch(dino.slug);
+const eraGroup = ['triassic', 'jurassic', 'cretaceous'].includes(dino.era) ? dino.era : 'other';
+const href = `/${dino.section}/${dino.slug}/`;
+---
+
+<a
+  class="dino-card"
+  href={href}
+  style={`--tint:${swatch.tint};`}
+  data-card
+  data-name={`${dino.name} ${dino.scientificName}`.toLowerCase()}
+  data-diet={dino.diet}
+  data-when={eraGroup}
+>
+  <div class="dino-card__art">
+    <span class="dino-card__num">#{String(dino.number).padStart(2, '0')}</span>
+    <span class="dino-card__diet" role="img" aria-label={dino.diet} title={dino.diet}>{dietEmoji(dino.diet)}</span>
+    {!dino.isDinosaur && <span class="dino-card__neighbour">Not a dino!</span>}
+    <Image
+      src={modelImage(dino.slug)}
+      alt={dino.alt}
+      widths={[220, 360, 520]}
+      sizes="(max-width: 620px) 44vw, (max-width: 1180px) 24vw, 270px"
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+    />
+  </div>
+  <div class="dino-card__body">
+    <h3 class="dino-card__name">{dino.name}</h3>
+    <p class="dino-card__meta">
+      <span>{dino.period}</span>
+      <span aria-hidden="true">·</span>
+      <span>{dino.diet}</span>
+    </p>
+  </div>
+</a>

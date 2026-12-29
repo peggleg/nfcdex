@@ -1,0 +1,2024 @@
+[
+  {
+    "number": 1,
+    "section": "dinos",
+    "slug": "t-rex",
+    "name": "T-Rex",
+    "scientificName": "Tyrannosaurus rex",
+    "say": "tie-RAN-oh-SOR-us REX",
+    "meaning": "tyrant lizard king",
+    "group": "Theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "68–66 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 12 m (40 ft)",
+    "weight": "About 8 tonnes (8.8 tons)",
+    "where": "Western North America",
+    "alt": "Chibi sage-green T-Rex model with a big toothy grin, tiny arms and a round base",
+    "intro": "Roar! I'm T-Rex, the most famous dinosaur of them all. I was big, bold and had a bite to match my roar — even though my arms were famously tiny!",
+    "wowFacts": [
+      {
+        "emoji": "🦷",
+        "title": "Banana-sized teeth",
+        "text": "My teeth could be over 20 cm (8 in) long — about the size of a banana! They were thick and strong enough to crunch bone."
+      },
+      {
+        "emoji": "💪",
+        "title": "Tiny but mighty arms",
+        "text": "My arms were only about 1 m (3 ft) long, but scientists think they were strong enough to lift around 200 kg (440 lb) — about two fridges!"
+      },
+      {
+        "emoji": "👃",
+        "title": "Super sniffer",
+        "text": "My brain had huge smell centres, so I could sniff out food from far away."
+      },
+      {
+        "emoji": "⚡",
+        "title": "Bone-crunching bite",
+        "text": "Scientists estimate I had the strongest bite of any land animal ever. My jaws could crush bones with ease."
+      },
+      {
+        "emoji": "☄️",
+        "title": "Last of the giants",
+        "text": "I lived right at the end of the age of dinosaurs, just before the giant asteroid impact 66 million years ago."
+      }
+    ],
+    "sizeCompare": "As long as a school bus and about as heavy as 6 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Tyrannosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Tyrannosaurus",
+        "url": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "section": "dinos",
+    "slug": "triceratops",
+    "name": "Triceratops",
+    "scientificName": "Triceratops horridus",
+    "say": "try-SERR-uh-tops",
+    "meaning": "three-horned face",
+    "group": "Ceratopsian dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "69–66 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 8–9 m (26–30 ft)",
+    "weight": "About 5–13 tonnes (11,000–30,000 lb)",
+    "where": "Western North America",
+    "alt": "Chibi dusty-blue Triceratops model with three horns, a big frill and a round base",
+    "intro": "Hi, I'm Triceratops! Check out my three horns and my giant bony frill. I was one of the last dinosaurs around, and I shared my world with T-Rex.",
+    "wowFacts": [
+      {
+        "emoji": "🦏",
+        "title": "Three real horns",
+        "text": "I had two long horns above my eyes and a shorter one on my nose. The brow horns could grow about 1 m (3 ft) long!"
+      },
+      {
+        "emoji": "🛡️",
+        "title": "Giant frill",
+        "text": "My skull, including my frill, could be as long as 2.5 m (8 ft) — about as long as a sofa!"
+      },
+      {
+        "emoji": "🦜",
+        "title": "Parrot beak",
+        "text": "I had a toothless beak for snipping plants, plus hundreds of teeth packed in batteries for grinding them up."
+      },
+      {
+        "emoji": "⚔️",
+        "title": "T. rex neighbour",
+        "text": "I lived alongside T-Rex. Scientists have found T-Rex tooth marks on Triceratops bones — so we really did meet!"
+      }
+    ],
+    "sizeCompare": "As long as a delivery van and heavier than 4 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Triceratops",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+      },
+      {
+        "label": "Wikipedia — Triceratops",
+        "url": "https://en.wikipedia.org/wiki/Triceratops"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "section": "dinos",
+    "slug": "stegosaurus",
+    "name": "Stegosaurus",
+    "scientificName": "Stegosaurus stenops",
+    "say": "STEG-oh-SOR-us",
+    "meaning": "roof lizard",
+    "group": "Stegosaur (armoured dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "155–145 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 7–9 m (23–30 ft)",
+    "weight": "About 4–7 tonnes (4.4–7.7 tons)",
+    "where": "Western USA & Portugal",
+    "alt": "Chibi sandy-yellow Stegosaurus model with tall plates along its back and a round base",
+    "intro": "Hello! I'm Stegosaurus, the dinosaur with a row of giant plates on my back and spikes on my tail. I may not have had the biggest brain, but I had great defences!",
+    "wowFacts": [
+      {
+        "emoji": "🛡️",
+        "title": "17 bony plates",
+        "text": "My plates stood in two staggered rows along my back. Some were about 60 cm (2 ft) across — bigger than a dinner plate!"
+      },
+      {
+        "emoji": "🌡️",
+        "title": "Solar panels?",
+        "text": "Scientists think my plates may have helped me show off, control my body temperature, or both. They were covered in keratin, like your fingernails."
+      },
+      {
+        "emoji": "🌵",
+        "title": "Tail spikes!",
+        "text": "My tail had four long spikes, each up to about 60 cm (2 ft) long. It was a spiky surprise for any hungry Allosaurus."
+      },
+      {
+        "emoji": "🧠",
+        "title": "Tiny brain",
+        "text": "My brain weighed about as much as a dog's — tiny for an animal that weighed as much as three cars!"
+      }
+    ],
+    "sizeCompare": "As long as a bus and about as heavy as 3 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Stegosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Stegosaurus",
+        "url": "https://en.wikipedia.org/wiki/Stegosaurus"
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "section": "dinos",
+    "slug": "brachiosaurus",
+    "name": "Brachiosaurus",
+    "scientificName": "Brachiosaurus altithorax",
+    "say": "BRACK-ee-oh-SOR-us",
+    "meaning": "arm lizard",
+    "group": "Sauropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "155–145 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 18–22 m (60–72 ft)",
+    "weight": "About 28–47 tonnes (31–52 tons)",
+    "where": "Western North America",
+    "alt": "Chibi pale-sage Brachiosaurus model with a long upright neck and a round base",
+    "intro": "Hi there! I'm Brachiosaurus, a gentle giant with front legs longer than my back legs. That meant I could reach leaves that other dinosaurs couldn't!",
+    "wowFacts": [
+      {
+        "emoji": "🦒",
+        "title": "Neck longer than a bus",
+        "text": "My neck was around 9 m (30 ft) long — about as long as a school bus!"
+      },
+      {
+        "emoji": "🏢",
+        "title": "Tall as a building",
+        "text": "With my neck stretched up, my head could reach about 12–13 m (40 ft) off the ground — as tall as a four-storey building."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Front legs longer",
+        "text": "My front legs were longer than my back legs, so my shoulders were higher than my hips. That's why I'm called the 'arm lizard'."
+      },
+      {
+        "emoji": "👃",
+        "title": "Nostrils up high",
+        "text": "My nostrils sat high on my snout — but not on top like a snorkel, even though old pictures used to show them that way."
+      },
+      {
+        "emoji": "🥬",
+        "title": "Leaf muncher",
+        "text": "I used peg-like teeth to strip leaves from branches, then swallowed them to digest in my huge gut."
+      }
+    ],
+    "sizeCompare": "Longer than 4 family cars parked end to end, and heavier than 25 family cars!",
+    "sources": [
+      {
+        "label": "Natural History Museum — Brachiosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Brachiosaurus",
+        "url": "https://en.wikipedia.org/wiki/Brachiosaurus"
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "section": "dinos",
+    "slug": "ankylosaurus",
+    "name": "Ankylosaurus",
+    "scientificName": "Ankylosaurus magniventris",
+    "say": "an-KY-loh-SOR-us",
+    "meaning": "fused lizard",
+    "group": "Ankylosaur (armoured dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "70–66 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 6–8 m (20–26 ft)",
+    "weight": "About 5–8 tonnes (5.5–8.8 tons)",
+    "where": "Western North America",
+    "alt": "Chibi tan armoured Ankylosaurus model with bumps on its back and a round base",
+    "intro": "Hi, I'm Ankylosaurus — a walking fortress! My back was covered in bony armour, and my tail ended in a club that could swing like a wrecking ball.",
+    "wowFacts": [
+      {
+        "emoji": "🛡️",
+        "title": "Armour everywhere",
+        "text": "Bony plates called osteoderms covered my back and sides, and bony spikes protected my head. I was like a walking suit of armour!"
+      },
+      {
+        "emoji": "🔨",
+        "title": "Tail club",
+        "text": "My tail ended in a heavy club of fused bone. With a strong swing, it was a serious warning to predators like T-Rex."
+      },
+      {
+        "emoji": "🐢",
+        "title": "Low and wide",
+        "text": "I had short, sturdy legs and a very wide body — I was built low to the ground, like a tank with a tail."
+      },
+      {
+        "emoji": "🦜",
+        "title": "Beak for plants",
+        "text": "I had a beak and small leaf-shaped teeth, perfect for munching ferns, shrubs and other low plants."
+      }
+    ],
+    "sizeCompare": "As long as a large van and about as heavy as 4 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Ankylosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Ankylosaurus",
+        "url": "https://en.wikipedia.org/wiki/Ankylosaurus"
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "section": "dinos",
+    "slug": "velociraptor",
+    "name": "Velociraptor",
+    "scientificName": "Velociraptor mongoliensis",
+    "say": "veh-LOSS-ih-RAP-tor",
+    "meaning": "swift thief",
+    "group": "Dromaeosaur (raptor dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "75–71 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 1.5–2 m (5–7 ft) including tail",
+    "weight": "About 14–20 kg (31–44 lb)",
+    "where": "Mongolia & China (Gobi Desert)",
+    "alt": "Chibi terracotta-orange Velociraptor model with a long tail and a round base",
+    "intro": "Hi! I'm Velociraptor. The movies made me look huge and scaly, but really I was about the size of a big turkey — and covered in feathers!",
+    "wowFacts": [
+      {
+        "emoji": "🦃",
+        "title": "Turkey-sized terror",
+        "text": "I was only about 0.5 m (1.6 ft) tall at the hips and weighed 14–20 kg. The giant 'raptors' in films were based on a bigger cousin called Deinonychus."
+      },
+      {
+        "emoji": "🗡️",
+        "title": "Sickle claw",
+        "text": "On each foot, my second toe carried a big curved claw that I held up off the ground. It was perfect for gripping prey."
+      },
+      {
+        "emoji": "🪶",
+        "title": "Feathered!",
+        "text": "Bumps called quill knobs on my forearm bones show where feathers were attached. I had bird-like feathers on my arms and tail."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Fighting fossil",
+        "text": "One famous fossil from Mongolia shows a Velociraptor and a Protoceratops frozen in a fight — they were buried together mid-battle!"
+      },
+      {
+        "emoji": "🔎",
+        "title": "Named in 1924",
+        "text": "Scientists named me almost exactly 100 years ago, from fossils found in the Gobi Desert."
+      }
+    ],
+    "sizeCompare": "As long as a bicycle and about as heavy as a medium-size dog.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Velociraptor",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html"
+      },
+      {
+        "label": "Wikipedia — Velociraptor",
+        "url": "https://en.wikipedia.org/wiki/Velociraptor"
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "section": "dinos",
+    "slug": "spinosaurus",
+    "name": "Spinosaurus",
+    "scientificName": "Spinosaurus aegyptiacus",
+    "say": "SPY-noh-SOR-us",
+    "meaning": "spine lizard",
+    "group": "Spinosaurid theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 100–94 million years ago",
+    "diet": "Meat-eater",
+    "dietNote": "mostly fish",
+    "length": "About 14 m (46 ft)",
+    "weight": "About 7 tonnes (7.7 tons)",
+    "where": "North Africa (Egypt & Morocco)",
+    "alt": "Chibi teal-blue Spinosaurus model with a tall sail on its back and a round base",
+    "intro": "Hello, I'm Spinosaurus — the longest meat-eating dinosaur we know of! I had a giant sail on my back, a crocodile-like snout, and I loved to fish.",
+    "wowFacts": [
+      {
+        "emoji": "⛵",
+        "title": "My famous sail",
+        "text": "My back spines grew at least 1.65 m (5.4 ft) long, with skin stretched between them to make a sail. It probably helped me show off to other Spinosaurus."
+      },
+      {
+        "emoji": "🐊",
+        "title": "Crocodile snout",
+        "text": "My long, narrow snout was full of straight, cone-shaped teeth — perfect for grabbing slippery fish."
+      },
+      {
+        "emoji": "🎣",
+        "title": "Fish hunter",
+        "text": "I was related to Baryonyx, and fish made up a big part of my diet. I may have caught giant sawfish in ancient rivers."
+      },
+      {
+        "emoji": "🏊",
+        "title": "Swimmer?",
+        "text": "My paddle-like tail and dense bones suggest I spent lots of time in water. Scientists still debate exactly how good a swimmer I was."
+      },
+      {
+        "emoji": "💥",
+        "title": "Lost and found",
+        "text": "My first fossils were described in 1915, then destroyed in World War II. New fossils found since the 2010s have helped scientists rebuild my story."
+      }
+    ],
+    "sizeCompare": "Longer than a school bus and about as heavy as 5 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Spinosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Spinosaurus",
+        "url": "https://en.wikipedia.org/wiki/Spinosaurus"
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "section": "dinos",
+    "slug": "parasaurolophus",
+    "name": "Parasaurolophus",
+    "scientificName": "Parasaurolophus walkeri",
+    "say": "PARR-uh-sore-OL-oh-fuss",
+    "meaning": "near-crested lizard",
+    "group": "Hadrosaur (duck-billed dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 76.5–73 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 9.5 m (31 ft)",
+    "weight": "Over 5 tonnes (5.5 tons)",
+    "where": "Western North America",
+    "alt": "Chibi pale-green Parasaurolophus model with a long backward-curving head crest and a round base",
+    "intro": "Hi, I'm Parasaurolophus! My head had a long, hollow crest that might have worked like a built-in trumpet. Imagine a dinosaur band honking across the forest!",
+    "wowFacts": [
+      {
+        "emoji": "🎺",
+        "title": "Dinosaur trombone",
+        "text": "My long hollow crest connected to my nostrils. Scientists think it could make deep honking calls to keep in touch with my herd."
+      },
+      {
+        "emoji": "🦆",
+        "title": "Duck bill",
+        "text": "I had a flat, duck-like beak for cropping plants, and hundreds of teeth packed together in batteries for grinding leaves."
+      },
+      {
+        "emoji": "🚶",
+        "title": "Two legs or four",
+        "text": "I could walk on two legs when moving fast, or on all fours while browsing plants. Flexible!"
+      },
+      {
+        "emoji": "👨‍👩‍👧",
+        "title": "Herd life",
+        "text": "Fossils of several Parasaurolophus found together suggest we may have travelled in groups."
+      }
+    ],
+    "sizeCompare": "As long as a school bus and about as heavy as 3 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Parasaurolophus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/parasaurolophus.html"
+      },
+      {
+        "label": "Wikipedia — Parasaurolophus",
+        "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "section": "dinos",
+    "slug": "pteranodon",
+    "name": "Pteranodon",
+    "scientificName": "Pteranodon longiceps",
+    "say": "teh-RAN-oh-don",
+    "meaning": "winged and toothless",
+    "group": "Pterosaur (flying reptile)",
+    "isDinosaur": false,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 86–84 million years ago",
+    "diet": "Meat-eater",
+    "dietNote": "mostly fish",
+    "length": "Wingspan about 6–7 m (20–23 ft)",
+    "weight": "About 20–35 kg (44–77 lb)",
+    "where": "Western USA (Kansas, South Dakota & more)",
+    "alt": "Chibi coral-pink Pteranodon model with a long head crest and a round base",
+    "intro": "Hi, I'm Pteranodon! I wasn't a dinosaur — I was a flying reptile called a pterosaur. I soared over an ancient sea on wings as wide as a small car is long.",
+    "wowFacts": [
+      {
+        "emoji": "🪁",
+        "title": "Wings like a kite",
+        "text": "Male Pteranodon had wingspans of 5.6–7.6 m (18–25 ft). My wing membrane stretched from my body all the way to the tip of one very long finger."
+      },
+      {
+        "emoji": "🦷",
+        "title": "No teeth!",
+        "text": "My name means 'winged and toothless'. I had a long beak with no teeth, and probably swallowed fish whole."
+      },
+      {
+        "emoji": "👑",
+        "title": "Crest parade",
+        "text": "I had a long crest pointing backwards from my head. Males had bigger crests than females — probably to show off."
+      },
+      {
+        "emoji": "🚶",
+        "title": "Walking on wings",
+        "text": "On the ground I walked on all fours, using my wing fingers like crutches. Not very graceful, but it worked!"
+      },
+      {
+        "emoji": "🦴",
+        "title": "Superstar fossils",
+        "text": "More Pteranodon fossils have been found than any other pterosaur — about 1,200 specimens!"
+      }
+    ],
+    "sizeCompare": "Wings wider than a small car is long, yet weighing only as much as a big suitcase (20–35 kg).",
+    "sources": [
+      {
+        "label": "Wikipedia — Pteranodon",
+        "url": "https://en.wikipedia.org/wiki/Pteranodon"
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "section": "dinos",
+    "slug": "plesiosaurus",
+    "name": "Plesiosaurus",
+    "scientificName": "Plesiosaurus dolichodeirus",
+    "say": "PLEE-see-oh-SOR-us",
+    "meaning": "near lizard",
+    "group": "Plesiosaur (marine reptile)",
+    "isDinosaur": false,
+    "period": "Early Jurassic",
+    "era": "jurassic",
+    "lived": "About 200–175 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 3.5 m (11 ft)",
+    "weight": "About 150–250 kg (330–550 lb)",
+    "where": "England (Lyme Regis, Dorset)",
+    "alt": "Chibi sky-blue Plesiosaurus model with four flippers and a round base",
+    "intro": "Hello! I'm Plesiosaurus, a sea reptile with four flippers and a very long neck. I flew through the water like a sea turtle — and I wasn't a dinosaur at all.",
+    "wowFacts": [
+      {
+        "emoji": "🏊",
+        "title": "Four flippers",
+        "text": "I had two pairs of long flippers. Scientists think I 'flew' underwater, moving them like a sea turtle or penguin rather than paddling like a duck."
+      },
+      {
+        "emoji": "🦒",
+        "title": "Long, long neck",
+        "text": "My slender neck had dozens of small vertebrae and a tiny head at the end. I could grab fish before they saw me coming."
+      },
+      {
+        "emoji": "🐣",
+        "title": "Mum and babies",
+        "text": "Unlike most reptiles, plesiosaurs gave birth to live young in the water — no eggs on a beach needed!"
+      },
+      {
+        "emoji": "🕵️",
+        "title": "Mary Anning's find",
+        "text": "In 1823, fossil hunter Mary Anning discovered a nearly complete Plesiosaurus skeleton at Lyme Regis. It helped change what people knew about prehistoric life."
+      },
+      {
+        "emoji": "🌊",
+        "title": "Nessie's cousin?",
+        "text": "My long neck and four flippers make people think of the Loch Ness monster — but I disappeared along with the dinosaurs 66 million years ago."
+      }
+    ],
+    "sizeCompare": "As long as a small car and about as heavy as 2–3 grown-ups.",
+    "sources": [
+      {
+        "label": "Wikipedia — Plesiosaurus",
+        "url": "https://en.wikipedia.org/wiki/Plesiosaurus"
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "section": "dinos",
+    "slug": "pachycephalosaurus",
+    "name": "Pachycephalosaurus",
+    "scientificName": "Pachycephalosaurus wyomingensis",
+    "say": "pack-ee-SEF-uh-loh-SOR-us",
+    "meaning": "thick-headed lizard",
+    "group": "Pachycephalosaur (dome-headed dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "70–66 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 4.5 m (15 ft)",
+    "weight": "About 370–450 kg (820–990 lb)",
+    "where": "Western USA & Canada",
+    "alt": "Chibi sand-coloured Pachycephalosaurus model with a big domed head and a round base",
+    "intro": "Hi, I'm Pachycephalosaurus! My head had a huge bony dome, like a natural helmet. Scientists think I may have used it to show off — or maybe for a little bumping!",
+    "wowFacts": [
+      {
+        "emoji": "🪖",
+        "title": "Bony helmet",
+        "text": "The dome on top of my skull was made of very thick solid bone. My name, Pachycephalosaurus, means 'thick-headed lizard'."
+      },
+      {
+        "emoji": "🐏",
+        "title": "Head-butt or show-off?",
+        "text": "Scientists have debated for years whether I rammed heads like a bighorn sheep. Many now think I used my dome more for showing off — or for gentle body bumps."
+      },
+      {
+        "emoji": "🌿",
+        "title": "Plants and maybe bugs",
+        "text": "I had small leaf-shaped teeth and a little beak. I probably ate plants, and maybe insects too."
+      },
+      {
+        "emoji": "🦖",
+        "title": "T. rex neighbour",
+        "text": "I lived in the same place and time as T-Rex and Triceratops — right at the end of the age of dinosaurs."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Mostly skulls",
+        "text": "I'm mainly known from my skull and thick skull roof. Scientists have found only a few other pieces of my body."
+      }
+    ],
+    "sizeCompare": "As long as a large car and about as heavy as a grand piano.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Pachycephalosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Pachycephalosaurus",
+        "url": "https://en.wikipedia.org/wiki/Pachycephalosaurus"
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "section": "dinos",
+    "slug": "dilophosaurus",
+    "name": "Dilophosaurus",
+    "scientificName": "Dilophosaurus wetherilli",
+    "say": "dy-LOF-oh-SOR-us",
+    "meaning": "two-crested lizard",
+    "group": "Theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Early Jurassic",
+    "era": "jurassic",
+    "lived": "About 186 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 7 m (23 ft)",
+    "weight": "About 400 kg (880 lb)",
+    "where": "Arizona, USA",
+    "alt": "Chibi lavender Dilophosaurus model with two head crests, a frilled collar and a round base",
+    "intro": "Hi, I'm Dilophosaurus! I had two rounded crests on my head — but no neck frill and no venom, no matter what the movies say!",
+    "wowFacts": [
+      {
+        "emoji": "👑",
+        "title": "Two head crests",
+        "text": "I had a pair of thin, arched bony crests on top of my skull. They were probably for showing off — like a dinosaur crown."
+      },
+      {
+        "emoji": "🎬",
+        "title": "Movie myth",
+        "text": "The film version of me had a frill around its neck and spat venom. There is no fossil evidence for either — sorry, Hollywood!"
+      },
+      {
+        "emoji": "🦴",
+        "title": "Light and hollow",
+        "text": "My neck vertebrae were hollow, making my skeleton light. I may have been a quick, agile hunter."
+      },
+      {
+        "emoji": "🦷",
+        "title": "Big for my time",
+        "text": "At about 7 m long, I was one of the earliest large predatory dinosaurs and the biggest land animal in North America at the time."
+      },
+      {
+        "emoji": "🐟",
+        "title": "Fish on the menu?",
+        "text": "Some scientists think I may have eaten fish as well as land animals, because of the shape of my snout and teeth."
+      }
+    ],
+    "sizeCompare": "As long as a camper van and about as heavy as a motorbike.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Dilophosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/dilophosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Dilophosaurus",
+        "url": "https://en.wikipedia.org/wiki/Dilophosaurus"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "section": "dinos",
+    "slug": "carnotaurus",
+    "name": "Carnotaurus",
+    "scientificName": "Carnotaurus sastrei",
+    "say": "KAR-noh-TOR-us",
+    "meaning": "meat-eating bull",
+    "group": "Abelisaurid theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 69–66 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 7.5–8 m (25–26 ft)",
+    "weight": "About 1.3–2.1 tonnes (1.4–2.3 tons)",
+    "where": "Patagonia, Argentina",
+    "alt": "Chibi coral-red Carnotaurus model with two small horns and a round base",
+    "intro": "Hi, I'm Carnotaurus! I had two little horns above my eyes like a bull, and arms so tiny they make T-Rex's arms look long!",
+    "wowFacts": [
+      {
+        "emoji": "🐂",
+        "title": "Bull horns",
+        "text": "Two cone-shaped horns, about 15 cm (6 in) long, sat above my eyes. They may have had keratin coverings and been used for showing off."
+      },
+      {
+        "emoji": "💪",
+        "title": "Tiny arms",
+        "text": "My arms were even shorter than T-Rex's! Each hand had four fingers, but the arms probably weren't very useful."
+      },
+      {
+        "emoji": "🏃",
+        "title": "Fast runner",
+        "text": "I had powerful tail muscles and long, slender legs. Scientists think I could run fast — possibly around 50 km/h (31 mph)!"
+      },
+      {
+        "emoji": "🐊",
+        "title": "Scaly skin",
+        "text": "Fossil skin impressions show I had a mosaic of scales and rows of little bony bumps along my body."
+      },
+      {
+        "emoji": "🦴",
+        "title": "One amazing skeleton",
+        "text": "I'm known from a single, mostly complete skeleton found in Argentina in 1984 — including one of the best-preserved skulls of any big theropod."
+      }
+    ],
+    "sizeCompare": "As long as a big van and about as heavy as a small car.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Carnotaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/carnotaurus.html"
+      },
+      {
+        "label": "Wikipedia — Carnotaurus",
+        "url": "https://en.wikipedia.org/wiki/Carnotaurus"
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "section": "dinos",
+    "slug": "therizinosaurus",
+    "name": "Therizinosaurus",
+    "scientificName": "Therizinosaurus cheloniformis",
+    "say": "ther-ih-ZEEN-oh-SOR-us",
+    "meaning": "scythe lizard",
+    "group": "Therizinosaur (feathered theropod dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 70 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 9–10 m (30–33 ft)",
+    "weight": "About 3–5 tonnes (3.3–5.5 tons)",
+    "where": "Mongolia (Gobi Desert)",
+    "alt": "Chibi seafoam-teal Therizinosaurus model with long claws and a round base",
+    "intro": "Hello, I'm Therizinosaurus! I had the longest hand claws of any land animal — over half a metre long! — but I used them to pull leaves toward my beak, not to fight.",
+    "wowFacts": [
+      {
+        "emoji": "🔪",
+        "title": "Scythe claws",
+        "text": "My three hand claws measured over 50 cm (20 in) of bone — and maybe up to 1 m with their horny coverings. No other land animal is known to have longer!"
+      },
+      {
+        "emoji": "🌿",
+        "title": "Plant-eating theropod",
+        "text": "Not all theropods ate meat! I was a slow-moving, long-necked plant-eater, using my claws to pull branches closer to my beak."
+      },
+      {
+        "emoji": "🐢",
+        "title": "Turtle mix-up",
+        "text": "When my first fossils were found in 1948, scientists thought the giant claw came from an enormous turtle-like reptile. That's why my species name means 'turtle-like'."
+      },
+      {
+        "emoji": "🪶",
+        "title": "Feathery relatives",
+        "text": "I'm known from only a few bones, but my close relatives had feathers. I may have looked like a giant, grumpy budgie."
+      },
+      {
+        "emoji": "🦒",
+        "title": "High browser",
+        "text": "I stood 4–5 m (13–16 ft) tall and could reach high leaves that smaller plant-eaters couldn't."
+      }
+    ],
+    "sizeCompare": "As long as a fire engine and about as heavy as 3 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Therizinosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/therizinosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Therizinosaurus",
+        "url": "https://en.wikipedia.org/wiki/Therizinosaurus"
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "section": "dinos",
+    "slug": "iguanodon",
+    "name": "Iguanodon",
+    "scientificName": "Iguanodon bernissartensis",
+    "say": "ig-WAN-oh-don",
+    "meaning": "iguana tooth",
+    "group": "Ornithopod dinosaur",
+    "isDinosaur": true,
+    "period": "Early Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 130–120 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 9–11 m (30–36 ft)",
+    "weight": "About 4.5 tonnes (5 tons)",
+    "where": "Europe (Belgium, Germany & Spain)",
+    "alt": "Chibi sage-green Iguanodon model with a rounded body and a round base",
+    "intro": "Hi, I'm Iguanodon! I had a spike on each thumb and a beak for munching plants. People have been studying me since 1825 — I'm one of the first dinosaurs ever named!",
+    "wowFacts": [
+      {
+        "emoji": "👍",
+        "title": "Thumb spike",
+        "text": "I had a large pointed spike on each thumb. Scientists once thought it was a horn on my nose — now it's thought to be for defence or for breaking open plants."
+      },
+      {
+        "emoji": "⛏️",
+        "title": "38 skeletons in a mine",
+        "text": "In 1878, miners in Bernissart, Belgium, found about 38 complete Iguanodon skeletons at the bottom of a coal mine — one of the greatest dinosaur discoveries ever."
+      },
+      {
+        "emoji": "📜",
+        "title": "A dinosaur pioneer",
+        "text": "Gideon Mantell named Iguanodon in 1825 from a few fossil teeth. It was only the second dinosaur ever named — before the word 'dinosaur' even existed!"
+      },
+      {
+        "emoji": "🦷",
+        "title": "Plant grinder",
+        "text": "I had a toothless beak and rows of cheek teeth for chewing tough plants. I could walk on two legs or all four."
+      },
+      {
+        "emoji": "🎨",
+        "title": "Changing looks",
+        "text": "Early models looked like giant iguanas. Today we know I was a bulky, 4.5-tonne animal with a thick tail and strong legs."
+      }
+    ],
+    "sizeCompare": "As long as a school bus and about as heavy as 3 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Iguanodon",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/iguanodon.html"
+      },
+      {
+        "label": "Wikipedia — Iguanodon",
+        "url": "https://en.wikipedia.org/wiki/Iguanodon"
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "section": "dinos",
+    "slug": "allosaurus",
+    "name": "Allosaurus",
+    "scientificName": "Allosaurus fragilis",
+    "say": "AL-oh-SOR-us",
+    "meaning": "different lizard",
+    "group": "Theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "156–143 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 8–9 m (26–30 ft)",
+    "weight": "About 1.7–2.7 tonnes (1.9–3 tons)",
+    "where": "Western USA & Portugal",
+    "alt": "Chibi periwinkle-blue Allosaurus model with small brow horns and a round base",
+    "intro": "Hi, I'm Allosaurus, the top hunter of the Late Jurassic! I had small horns above my eyes, strong three-fingered arms, and lots of sharp teeth.",
+    "wowFacts": [
+      {
+        "emoji": "🦷",
+        "title": "Slicing teeth",
+        "text": "My curved, serrated teeth were perfect for slicing through meat. I grew new teeth all my life to replace the ones I lost."
+      },
+      {
+        "emoji": "🐾",
+        "title": "Three-fingered grabbers",
+        "text": "My arms were short but strong, with three fingers ending in big curved claws for grabbing prey."
+      },
+      {
+        "emoji": "😠",
+        "title": "Brow horns",
+        "text": "I had small bony crests above my eyes. They may have helped me show off or shade my eyes."
+      },
+      {
+        "emoji": "🦕",
+        "title": "Stegosaurus neighbour",
+        "text": "I lived alongside Stegosaurus, Brachiosaurus and Diplodocus. I probably hunted younger sauropods and other plant-eaters."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Bonebed mystery",
+        "text": "The Cleveland-Lloyd quarry in Utah holds thousands of Allosaurus bones from many individuals. Why so many died there is still a mystery!"
+      }
+    ],
+    "sizeCompare": "As long as a bus and about as heavy as a small car.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Allosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/allosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Allosaurus",
+        "url": "https://en.wikipedia.org/wiki/Allosaurus"
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "section": "dinos",
+    "slug": "diplodocus",
+    "name": "Diplodocus",
+    "scientificName": "Diplodocus carnegii",
+    "say": "dih-PLOD-oh-kuss",
+    "meaning": "double beam",
+    "group": "Sauropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "About 152–149 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 24–26 m (79–85 ft)",
+    "weight": "About 11–15 tonnes (12–17 tons)",
+    "where": "Western USA (Morrison Formation)",
+    "alt": "Chibi peach-tan Diplodocus model with a long neck, long tail and a round base",
+    "intro": "Hi, I'm Diplodocus! I had a very long neck, a whip-like tail and four tree-trunk legs. I was longer than most buses — and maybe even longer than a blue whale!",
+    "wowFacts": [
+      {
+        "emoji": "🦴",
+        "title": "Double-beamed tail",
+        "text": "The bones under my tail had two beams instead of one. That's why I'm called Diplodocus, which means 'double beam' — it may have protected blood vessels in my big tail."
+      },
+      {
+        "emoji": "💥",
+        "title": "Whip-crack tail",
+        "text": "My tail was made of dozens of vertebrae and could swing very fast. Scientists think it may have cracked like a giant whip — possibly to warn off predators or show off!"
+      },
+      {
+        "emoji": "🪥",
+        "title": "Peg teeth",
+        "text": "I had small peg-like teeth at the front of my mouth for stripping leaves from branches. I didn't chew them — I swallowed them whole."
+      },
+      {
+        "emoji": "🌍",
+        "title": "Dippy the superstar",
+        "text": "In the 1900s, Andrew Carnegie sent copies of my skeleton to museums around the world. The famous 'Dippy' in London is a copy of Diplodocus carnegii!"
+      },
+      {
+        "emoji": "🐳",
+        "title": "Longer than a blue whale?",
+        "text": "At 24–26 m (79–85 ft), I was about as long as a blue whale — but much lighter, because so much of me was neck and tail!"
+      }
+    ],
+    "sizeCompare": "Longer than 5 family cars parked end to end, and about as heavy as 8 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Diplodocus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html"
+      },
+      {
+        "label": "Wikipedia — Diplodocus",
+        "url": "https://en.wikipedia.org/wiki/Diplodocus"
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "section": "dinos",
+    "slug": "kentrosaurus",
+    "name": "Kentrosaurus",
+    "scientificName": "Kentrosaurus aethiopicus",
+    "say": "KEN-troh-SOR-us",
+    "meaning": "pointed lizard",
+    "group": "Stegosaur (armoured dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "About 152 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 4–4.5 m (13–15 ft)",
+    "weight": "About 700–1,600 kg (1,500–3,500 lb)",
+    "where": "Tanzania (Tendaguru Formation)",
+    "alt": "Chibi peach-coral Kentrosaurus model with spikes along its back and a round base",
+    "intro": "Hi, I'm Kentrosaurus! I'm the smaller African cousin of Stegosaurus. Instead of big back plates, I had lots of pointy spikes along my back and tail.",
+    "wowFacts": [
+      {
+        "emoji": "🌵",
+        "title": "Spiky back",
+        "text": "I had small plates on my neck and shoulders, then long spikes running down my back and tail. I also had a long spike on each shoulder!"
+      },
+      {
+        "emoji": "💥",
+        "title": "Tail weapon",
+        "text": "The longest spikes were on my tail. They were probably used to defend against hungry predators — and my muscular tail could swing them around."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Over 1,200 bones",
+        "text": "In 1909, a German expedition in Tanzania found more than 1,200 Kentrosaurus bones belonging to about 50 individuals. Many were later destroyed in World War II."
+      },
+      {
+        "emoji": "🌍",
+        "title": "African stegosaur",
+        "text": "My fossils come from the Tendaguru Formation in Tanzania, where I lived alongside the giant sauropod Giraffatitan."
+      }
+    ],
+    "sizeCompare": "As long as a family car and about as heavy as a horse.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Kentrosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/kentrosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Kentrosaurus",
+        "url": "https://en.wikipedia.org/wiki/Kentrosaurus"
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "section": "dinos",
+    "slug": "styracosaurus",
+    "name": "Styracosaurus",
+    "scientificName": "Styracosaurus albertensis",
+    "say": "sty-RAK-oh-SOR-us",
+    "meaning": "spiked lizard",
+    "group": "Ceratopsian dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 76–75 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 5.5 m (18 ft)",
+    "weight": "About 2.7 tonnes (3 tons)",
+    "where": "Alberta, Canada",
+    "alt": "Chibi mauve-purple Styracosaurus model with a frill of long spikes and a nose horn, on a round base",
+    "intro": "Hi, I'm Styracosaurus! I had a nose horn like a rhino and a frill surrounded by long spikes — like wearing a spiky crown!",
+    "wowFacts": [
+      {
+        "emoji": "👑",
+        "title": "Spiky crown",
+        "text": "My frill had four to six long spikes sticking out of it — some up to 60 cm (2 ft) long! It was probably mostly for showing off."
+      },
+      {
+        "emoji": "🦏",
+        "title": "Rhino horn",
+        "text": "My single nose horn could be up to 60 cm (2 ft) long and 15 cm (6 in) wide. I also had a small horn on each cheek."
+      },
+      {
+        "emoji": "🌿",
+        "title": "Plant chopper",
+        "text": "I used my parrot-like beak and shearing teeth to crop and slice tough plants."
+      },
+      {
+        "emoji": "🦕",
+        "title": "Dino Park neighbour",
+        "text": "I lived in Alberta alongside duck-billed dinosaurs like Corythosaurus and Parasaurolophus."
+      }
+    ],
+    "sizeCompare": "As long as a family car and about as heavy as 2 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Styracosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/styracosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Styracosaurus",
+        "url": "https://en.wikipedia.org/wiki/Styracosaurus"
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "section": "dinos",
+    "slug": "corythosaurus",
+    "name": "Corythosaurus",
+    "scientificName": "Corythosaurus casuarius",
+    "say": "koh-RITH-oh-SOR-us",
+    "meaning": "helmet lizard",
+    "group": "Hadrosaur (duck-billed dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 77–75.7 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 7.7–9 m (25–30 ft)",
+    "weight": "About 3–4 tonnes (3.3–4.4 tons)",
+    "where": "Alberta, Canada & Montana, USA",
+    "alt": "Chibi mint-green Corythosaurus model with a tall helmet-like crest and a round base",
+    "intro": "Hi, I'm Corythosaurus! My tall, helmet-shaped crest made me look like I was wearing an ancient Greek soldier's helmet. It might have helped me honk to my herd!",
+    "wowFacts": [
+      {
+        "emoji": "🪖",
+        "title": "Helmet head",
+        "text": "My skull, including my crest, was about 70 cm (2 ft 4 in) tall. My name comes from the Greek word for a Corinthian helmet."
+      },
+      {
+        "emoji": "🎺",
+        "title": "Hollow honker",
+        "text": "My crest was full of hollow nasal passages connected to my nose. I may have used it to make low, booming calls to other Corythosaurus."
+      },
+      {
+        "emoji": "🦷",
+        "title": "Tooth batteries",
+        "text": "I had hundreds of teeth packed tightly into grinding batteries. As they wore down, new teeth moved in to replace them."
+      },
+      {
+        "emoji": "🦆",
+        "title": "Duck-billed walker",
+        "text": "I had a flat, duck-like beak and could walk on two legs or four. I probably lived near rivers and coastal plains."
+      }
+    ],
+    "sizeCompare": "As long as a school bus and about as heavy as 2–3 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Corythosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/corythosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Corythosaurus",
+        "url": "https://en.wikipedia.org/wiki/Corythosaurus"
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "section": "dinos",
+    "slug": "mosasaurus",
+    "name": "Mosasaurus",
+    "scientificName": "Mosasaurus hoffmannii",
+    "say": "moh-zuh-SOR-us",
+    "meaning": "lizard of the Meuse River",
+    "group": "Mosasaur (marine reptile)",
+    "isDinosaur": false,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 82–66 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 12–17 m (39–56 ft) — estimates vary",
+    "weight": "Around 10 tonnes (11 tons)",
+    "where": "Europe & North America",
+    "alt": "Chibi ocean-teal Mosasaurus model with four flippers and a curved tail, on a round base",
+    "intro": "Hi, I'm Mosasaurus, the giant sea lizard of the Late Cretaceous! I wasn't a dinosaur — I was a marine reptile related to today's monitor lizards and snakes.",
+    "wowFacts": [
+      {
+        "emoji": "🦎",
+        "title": "Giant sea lizard",
+        "text": "My closest living relatives are monitor lizards and snakes — not dinosaurs. I was a squamate reptile that swapped land for the sea."
+      },
+      {
+        "emoji": "👄",
+        "title": "Double row of teeth",
+        "text": "I had teeth on my palate as well as my jaws, and a flexible double hinge in my lower jaw. That helped me swallow big slippery prey."
+      },
+      {
+        "emoji": "🏊",
+        "title": "Paddle tail",
+        "text": "I had four flippers and a long tail that bent downward at the end, with a two-lobed fluke — like a shark's tail!"
+      },
+      {
+        "emoji": "🦈",
+        "title": "Menus of the sea",
+        "text": "I ate fish, ammonites, sea turtles and even other marine reptiles. I was one of the top predators of my ocean."
+      },
+      {
+        "emoji": "🏛️",
+        "title": "The Maastricht skull",
+        "text": "The first Mosasaurus skull was found in the 1760s near Maastricht in the Netherlands. People argued about what it was before Georges Cuvier recognized it as a giant marine lizard in 1808."
+      }
+    ],
+    "sizeCompare": "Longer than a school bus and about as heavy as 6 family cars.",
+    "sources": [
+      {
+        "label": "Wikipedia — Mosasaurus",
+        "url": "https://en.wikipedia.org/wiki/Mosasaurus"
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "section": "dinos",
+    "slug": "ichthyosaurus",
+    "name": "Ichthyosaurus",
+    "scientificName": "Ichthyosaurus communis",
+    "say": "IK-thee-oh-SOR-us",
+    "meaning": "fish lizard",
+    "group": "Ichthyosaur (marine reptile)",
+    "isDinosaur": false,
+    "period": "Early Jurassic",
+    "era": "jurassic",
+    "lived": "About 200–180 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 2–3 m (6.5–10 ft)",
+    "weight": "About 80–150 kg (180–330 lb) — estimate",
+    "where": "Europe (England & Germany)",
+    "alt": "Chibi pale-blue Ichthyosaurus model with flippers and a dolphin-like tail, on a round base",
+    "intro": "Hi, I'm Ichthyosaurus — the 'fish lizard'! I looked a lot like a dolphin, with a long snout, big eyes and four flippers. I was a reptile, not a dinosaur.",
+    "wowFacts": [
+      {
+        "emoji": "👁️",
+        "title": "Giant eyes",
+        "text": "My eyes were huge and had a ring of bony plates inside to protect them. They may have helped me spot fish and squid in dim water."
+      },
+      {
+        "emoji": "🐬",
+        "title": "Dolphin-shaped",
+        "text": "My body was streamlined, with a dorsal fin and a crescent-shaped tail. I evolved a shape very similar to dolphins — even though we're not close relatives!"
+      },
+      {
+        "emoji": "🐣",
+        "title": "Mum and babies",
+        "text": "Fossils show Ichthyosaurus mothers with embryos and newborn babies inside them. I gave birth to live young in the water."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Mary Anning's fossils",
+        "text": "In the 1820s, Mary Anning found complete Ichthyosaurus skeletons at Lyme Regis. Her finds helped show that species can go extinct."
+      },
+      {
+        "emoji": "🦑",
+        "title": "Fish and squid dinner",
+        "text": "Fossil stomach contents and coprolites (fossil poo!) show I ate fish, squid and belemnites."
+      }
+    ],
+    "sizeCompare": "As long as a canoe and about as heavy as 1–2 grown-ups.",
+    "sources": [
+      {
+        "label": "Wikipedia — Ichthyosaurus",
+        "url": "https://en.wikipedia.org/wiki/Ichthyosaurus"
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "section": "dinos",
+    "slug": "archaeopteryx",
+    "name": "Archaeopteryx",
+    "scientificName": "Archaeopteryx lithographica",
+    "say": "ar-kee-OP-ter-iks",
+    "meaning": "ancient wing",
+    "group": "Avialan (bird-like dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "About 150 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 0.5 m (20 in) body, 0.7 m (2 ft 4 in) wingspan",
+    "weight": "About 0.5–1 kg (18–35 oz)",
+    "where": "Bavaria, Germany",
+    "alt": "Chibi sandy-gold Archaeopteryx model with feathers, wings and a round base",
+    "intro": "Hi, I'm Archaeopteryx! I had feathers and wings like a bird, but also teeth, clawed fingers and a long bony tail like a dinosaur. I'm a famous 'missing link' between the two!",
+    "wowFacts": [
+      {
+        "emoji": "🪶",
+        "title": "Half bird, half dino",
+        "text": "I had bird features like feathers and a wishbone, plus dinosaur features like teeth, three clawed fingers and a long bony tail."
+      },
+      {
+        "emoji": "🕊️",
+        "title": "First bird?",
+        "text": "For over a century I was called the oldest bird. Older bird-like dinosaurs have since been found, but I'm still one of the most important fossils ever discovered."
+      },
+      {
+        "emoji": "🌊",
+        "title": "Lagoon fossil",
+        "text": "My fossils were found in the Solnhofen limestone in Bavaria — a quiet ancient lagoon where feathers and fine bones were preserved in amazing detail."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Clawed wings",
+        "text": "I had three clawed fingers on each wing and flight feathers. Scientists think I could fly, maybe in short bursts or glides."
+      },
+      {
+        "emoji": "📜",
+        "title": "Darwin's evidence",
+        "text": "The first complete skeleton was found in 1861, just two years after Darwin published 'On the Origin of Species'. I became famous as evidence for evolution."
+      }
+    ],
+    "sizeCompare": "About the size of a magpie — and lighter than a loaf of bread!",
+    "sources": [
+      {
+        "label": "Natural History Museum — Archaeopteryx",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html"
+      },
+      {
+        "label": "Wikipedia — Archaeopteryx",
+        "url": "https://en.wikipedia.org/wiki/Archaeopteryx"
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "section": "dinos",
+    "slug": "dimetrodon",
+    "name": "Dimetrodon",
+    "scientificName": "Dimetrodon grandis",
+    "say": "dy-MET-roh-don",
+    "meaning": "two-shaped teeth",
+    "group": "Synapsid (not a dinosaur)",
+    "isDinosaur": false,
+    "period": "Permian",
+    "era": "permian",
+    "lived": "About 294–271 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 1.7–4.6 m (5.6–15 ft), depending on species",
+    "weight": "About 28–250 kg (62–551 lb)",
+    "where": "Texas & Oklahoma, USA",
+    "alt": "Chibi grey Dimetrodon model with a tall sail on its back and a round base",
+    "intro": "Hi, I'm Dimetrodon! You might think I was a dinosaur, but I lived about 40 million years BEFORE the first dinosaurs. I was a synapsid — a distant cousin of mammals like you!",
+    "wowFacts": [
+      {
+        "emoji": "⛵",
+        "title": "My famous sail",
+        "text": "My sail was made of long bony spines growing from my back vertebrae, with skin stretched between them. It may have been for showing off or controlling my temperature — scientists still debate!"
+      },
+      {
+        "emoji": "🦷",
+        "title": "Two kinds of teeth",
+        "text": "I had big sharp canines at the front and smaller teeth behind. Having different shapes of teeth in one jaw is a trait mammals share."
+      },
+      {
+        "emoji": "🕰️",
+        "title": "Older than dinos",
+        "text": "I lived during the Permian period, millions of years before the first dinosaurs. Most of my fossils come from the Red Beds of Texas and Oklahoma."
+      },
+      {
+        "emoji": "🧬",
+        "title": "Closer to you",
+        "text": "I was a synapsid, which means I'm more closely related to mammals (including humans) than to dinosaurs or lizards!"
+      },
+      {
+        "emoji": "🐟",
+        "title": "Top predator",
+        "text": "I was an apex predator of my time, hunting fish and early land animals like the amphibian Eryops."
+      }
+    ],
+    "sizeCompare": "As long as a small car and about as heavy as a big dog — the biggest species could reach 250 kg (550 lb).",
+    "sources": [
+      {
+        "label": "Wikipedia — Dimetrodon",
+        "url": "https://en.wikipedia.org/wiki/Dimetrodon"
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "section": "dinos",
+    "slug": "velociraptor-feathered",
+    "name": "Velociraptor (Feathered)",
+    "scientificName": "Velociraptor mongoliensis",
+    "say": "veh-LOSS-ih-RAP-tor",
+    "meaning": "swift thief",
+    "group": "Dromaeosaur (raptor dinosaur)",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "75–71 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 1.5–2 m (5–7 ft) including tail",
+    "weight": "About 14–20 kg (31–44 lb)",
+    "where": "Mongolia (Gobi Desert)",
+    "alt": "Chibi turquoise feathered Velociraptor model with a feather crest and fluffy tail, on a round base",
+    "intro": "Hi! I'm Velociraptor — and yes, this is the feathery me! Scientists found bumps on Velociraptor arm bones where feathers once grew, so I was probably covered in fluffy, bird-like feathers.",
+    "wowFacts": [
+      {
+        "emoji": "🪶",
+        "title": "Quill knobs prove it",
+        "text": "In 2007, scientists found quill knobs on a Velociraptor forearm bone — bumps where big feathers were anchored. That's direct evidence for feathers!"
+      },
+      {
+        "emoji": "🕊️",
+        "title": "Dino-bird",
+        "text": "Raptors like me are among the closest dinosaur relatives of birds. I couldn't fly like a modern bird, but feathers probably helped me with balance, speed and showing off."
+      },
+      {
+        "emoji": "🎭",
+        "title": "What colour was I?",
+        "text": "Nobody knows Velociraptor's exact colours yet. Scientists can read tiny colour structures in some fossil feathers — like in my relative Microraptor, which was shiny black."
+      },
+      {
+        "emoji": "🗡️",
+        "title": "Same killer kit",
+        "text": "Feathers didn't make me gentle! I still had the sickle claw on each foot and a mouth full of sharp teeth for hunting small animals."
+      },
+      {
+        "emoji": "🦃",
+        "title": "Still turkey-sized",
+        "text": "Fluffy or not, I was only about 0.5 m (1.6 ft) tall at the hips and weighed about as much as a medium-size dog."
+      }
+    ],
+    "sizeCompare": "As long as a bicycle and about as heavy as a medium-size dog.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Velociraptor",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html"
+      },
+      {
+        "label": "Wikipedia — Velociraptor",
+        "url": "https://en.wikipedia.org/wiki/Velociraptor"
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "section": "dinos",
+    "slug": "quetzalcoatlus",
+    "name": "Quetzalcoatlus",
+    "scientificName": "Quetzalcoatlus northropi",
+    "say": "ket-zal-koh-AT-lus",
+    "meaning": "after Quetzalcoatl, the Aztec feathered-serpent god",
+    "group": "Azhdarchid pterosaur (flying reptile)",
+    "isDinosaur": false,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 68 million years ago",
+    "diet": "Meat-eater",
+    "length": "Wingspan about 10–11 m (33–36 ft)",
+    "weight": "About 200–250 kg (440–550 lb)",
+    "where": "Texas, USA",
+    "alt": "Chibi apricot-sand Quetzalcoatlus model with a long beak, tall crest and a round base",
+    "intro": "Hi, I'm Quetzalcoatlus! I was one of the largest flying animals ever. Stand me on the ground and I was as tall as a giraffe — with a wingspan as long as four family cars parked end to end!",
+    "wowFacts": [
+      {
+        "emoji": "🦅",
+        "title": "Giant of the sky",
+        "text": "My wingspan was about 10–11 m (33–36 ft), and my bones were hollow to keep me light enough to fly."
+      },
+      {
+        "emoji": "🦒",
+        "title": "As tall as a giraffe",
+        "text": "Standing on all fours, my head could reach around 5 m (16 ft) high — about as tall as a giraffe!"
+      },
+      {
+        "emoji": "🚶",
+        "title": "Ground walker",
+        "text": "I walked on all fours with my wings folded like stilts. Scientists think I hunted a bit like a giant stork, stalking small prey on the ground."
+      },
+      {
+        "emoji": "🐭",
+        "title": "Snack-sized prey",
+        "text": "My long toothless beak probably picked up small dinosaurs, lizards, mammals and maybe eggs — swallowed whole."
+      },
+      {
+        "emoji": "🛩️",
+        "title": "How did I fly?",
+        "text": "I was big and heavy for a flyer. I probably launched myself into the air with my strong forelimbs and soared on rising air. Scientists still debate how!"
+      }
+    ],
+    "sizeCompare": "A wingspan as long as 4 family cars parked end to end, yet weighing only as much as 2–3 grown-ups.",
+    "sources": [
+      {
+        "label": "Wikipedia — Quetzalcoatlus",
+        "url": "https://en.wikipedia.org/wiki/Quetzalcoatlus"
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "section": "dinos",
+    "slug": "baryonyx",
+    "name": "Baryonyx",
+    "scientificName": "Baryonyx walkeri",
+    "say": "BARR-ee-ON-iks",
+    "meaning": "heavy claw",
+    "group": "Spinosaurid theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Early Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 130–125 million years ago",
+    "diet": "Meat-eater",
+    "dietNote": "mostly fish",
+    "length": "About 7.5–10 m (25–33 ft)",
+    "weight": "About 1.2–2 tonnes (1.3–2.2 tons)",
+    "where": "Surrey, England",
+    "alt": "Chibi blue-grey Baryonyx model with a long crocodile-like snout and a round base",
+    "intro": "Hi, I'm Baryonyx! My name means 'heavy claw' — I had a giant 31 cm (12 in) claw on each thumb, perfect for hooking slippery fish out of rivers.",
+    "wowFacts": [
+      {
+        "emoji": "🎣",
+        "title": "Fishing-hook thumb",
+        "text": "My first finger carried a huge curved claw about 31 cm (12 in) long. Scientists think I used it to scoop fish out of shallow water."
+      },
+      {
+        "emoji": "🐊",
+        "title": "Crocodile snout",
+        "text": "I had a long, low, narrow snout a bit like a gharial crocodile's, with around 96 small teeth."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Found by a fossil hunter",
+        "text": "In 1983, amateur collector William Walker found a giant claw in a clay pit in Surrey. It led to one of the most complete theropod skeletons ever found in the UK."
+      },
+      {
+        "emoji": "🐟",
+        "title": "Surf and turf",
+        "text": "My stomach area contained fossil fish scales — and bones of a young plant-eating dinosaur! So I ate fish, but I wasn't fussy."
+      },
+      {
+        "emoji": "🌊",
+        "title": "River wader",
+        "text": "My nostrils were set far back on my snout, and I probably spent lots of time wading in shallow water looking for fish."
+      }
+    ],
+    "sizeCompare": "As long as a delivery van and about as heavy as a family car.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Baryonyx",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/baryonyx.html"
+      },
+      {
+        "label": "Wikipedia — Baryonyx",
+        "url": "https://en.wikipedia.org/wiki/Baryonyx"
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "section": "dinos",
+    "slug": "ceratosaurus",
+    "name": "Ceratosaurus",
+    "scientificName": "Ceratosaurus nasicornis",
+    "say": "seh-RAT-oh-SOR-us",
+    "meaning": "horned lizard",
+    "group": "Ceratosaurian theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Jurassic",
+    "era": "jurassic",
+    "lived": "About 153–148 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 5.5–7 m (18–23 ft)",
+    "weight": "About 450–1,000 kg (1,000–2,200 lb)",
+    "where": "Western USA & Portugal",
+    "alt": "Chibi coral-red Ceratosaurus model with a small nose horn and a round base",
+    "intro": "Hi, I'm Ceratosaurus! I had a small horn on my nose, two bony ridges over my eyes, and a row of little bony plates down my back — fancy!",
+    "wowFacts": [
+      {
+        "emoji": "🦏",
+        "title": "Nose horn",
+        "text": "I had a prominent ridge-like horn on my snout and two smaller horns above my eyes. They may have had keratin coverings, like a rhino's horn."
+      },
+      {
+        "emoji": "🪨",
+        "title": "Armoured back",
+        "text": "I had rows of small bony plates called osteoderms along my neck and back. That's unusual for a big meat-eating dinosaur!"
+      },
+      {
+        "emoji": "🦷",
+        "title": "Blade teeth",
+        "text": "My deep jaws held long, blade-like teeth for slicing meat."
+      },
+      {
+        "emoji": "🖐️",
+        "title": "Four fingers",
+        "text": "My hands had four fingers — more than T-Rex had! It's a feature shared with some of the earliest theropods."
+      },
+      {
+        "emoji": "🌿",
+        "title": "Neighbour of giants",
+        "text": "I lived alongside Allosaurus, Stegosaurus, Diplodocus and Brachiosaurus in the Morrison Formation."
+      }
+    ],
+    "sizeCompare": "As long as a family car and about as heavy as a pony.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Ceratosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/ceratosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Ceratosaurus",
+        "url": "https://en.wikipedia.org/wiki/Ceratosaurus"
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "section": "dinos",
+    "slug": "amargasaurus",
+    "name": "Amargasaurus",
+    "scientificName": "Amargasaurus cazaui",
+    "say": "ah-MAR-goh-SOR-us",
+    "meaning": "La Amarga lizard",
+    "group": "Sauropod dinosaur",
+    "isDinosaur": true,
+    "period": "Early Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 130–120 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 9–13 m (30–43 ft)",
+    "weight": "About 2.5–4 tonnes (2.8–4.4 tons)",
+    "where": "Neuquén Province, Argentina",
+    "alt": "Chibi lilac Amargasaurus model with tall spines down its neck and a round base",
+    "intro": "Hi, I'm Amargasaurus! I was a smallish sauropod with two rows of tall spines running down my neck and back — like a double mohawk made of bone!",
+    "wowFacts": [
+      {
+        "emoji": "🦴",
+        "title": "Double-row spines",
+        "text": "I had two parallel rows of tall spines on my neck and upper back. The tallest neck spines reached 60 cm (2 ft) — taller than in any other known sauropod!"
+      },
+      {
+        "emoji": "🎨",
+        "title": "Sail or spikes?",
+        "text": "Scientists aren't sure whether skin stretched between my spines to make a sail, or whether they stuck out as spikes. Either way, they probably helped me show off."
+      },
+      {
+        "emoji": "🌿",
+        "title": "Low-to-mid browser",
+        "text": "My neck was shorter than most sauropods' necks. I probably ate plants at low to middle heights, with my snout around 80 cm (2 ft 7 in) above the ground."
+      },
+      {
+        "emoji": "🦴",
+        "title": "One great skeleton",
+        "text": "My only known skeleton was found in 1984 in Patagonia, Argentina. It's nearly complete, including part of my skull."
+      },
+      {
+        "emoji": "🗺️",
+        "title": "Patagonian home",
+        "text": "I lived in Early Cretaceous Argentina, in what is now the La Amarga Formation of Neuquén Province."
+      }
+    ],
+    "sizeCompare": "Longer than a fire engine and about as heavy as 2 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Amargasaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/amargasaurus.html"
+      },
+      {
+        "label": "Wikipedia — Amargasaurus",
+        "url": "https://en.wikipedia.org/wiki/Amargasaurus"
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "section": "dinos",
+    "slug": "protostega",
+    "name": "Protostega",
+    "scientificName": "Protostega gigas",
+    "say": "pro-toh-STEE-guh",
+    "meaning": "first roof",
+    "group": "Protostegid sea turtle",
+    "isDinosaur": false,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 86–83 million years ago",
+    "diet": "Omnivore",
+    "dietNote": "probably shellfish & soft sea creatures",
+    "length": "About 3–3.9 m (10–13 ft)",
+    "weight": "Up to about 900 kg (2,000 lb)",
+    "where": "Kansas, USA (ancient sea)",
+    "alt": "Chibi mint-green Protostega sea turtle model with flippers and a round base",
+    "intro": "Hi, I'm Protostega! I was one of the biggest sea turtles ever — bigger than a bathtub, with a shell up to 2 m long. I paddled through the same ancient sea as Pteranodon!",
+    "wowFacts": [
+      {
+        "emoji": "🐢",
+        "title": "Turtle giant",
+        "text": "With a total length of up to 3.9 m (13 ft), I'm the second-largest sea turtle ever discovered — only Archelon was bigger."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Light shell",
+        "text": "My shell had fewer and thinner bones than a modern turtle's. That made me lighter and better at swimming."
+      },
+      {
+        "emoji": "🍤",
+        "title": "Crunchy snacks",
+        "text": "My long lower jaw suggests I ate hard-shelled creatures like crustaceans — and maybe softer things like jellyfish too."
+      },
+      {
+        "emoji": "🌊",
+        "title": "Kansas ocean",
+        "text": "Kansas was underwater during the Late Cretaceous, covered by the Western Interior Seaway. My fossils come from the Smoky Hill Chalk."
+      },
+      {
+        "emoji": "🏛️",
+        "title": "Named by Cope",
+        "text": "The famous fossil hunter Edward Drinker Cope named me in 1872."
+      }
+    ],
+    "sizeCompare": "Shell as wide as a dining table and about as heavy as a small car.",
+    "sources": [
+      {
+        "label": "Smithsonian Ocean — One Large Turtle: Protostega gigas",
+        "url": "https://www.ocean.si.edu/ocean-life/reptiles/one-large-turtle-protostega-gigas"
+      },
+      {
+        "label": "Wikipedia — Protostega",
+        "url": "https://en.wikipedia.org/wiki/Protostega"
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "section": "dinos",
+    "slug": "deinosuchus",
+    "name": "Deinosuchus",
+    "scientificName": "Deinosuchus hatcheri",
+    "say": "DY-noh-SOO-kus",
+    "meaning": "terror crocodile",
+    "group": "Giant crocodilian relative (not a dinosaur)",
+    "isDinosaur": false,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 82–73 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 8–10 m (26–33 ft), some maybe bigger",
+    "weight": "About 2.5–5 tonnes (2.8–5.5 tons)",
+    "where": "North America (Texas to the East Coast)",
+    "alt": "Chibi olive-green Deinosuchus crocodile model with a big toothy snout and a round base",
+    "intro": "Hi, I'm Deinosuchus — the 'terror crocodile'! I was a giant cousin of today's alligators, big enough to ambush dinosaurs at the water's edge.",
+    "wowFacts": [
+      {
+        "emoji": "🐊",
+        "title": "Giant croc",
+        "text": "I was far bigger than any living crocodile or alligator. The biggest of my kind grew past 9 m (30 ft) long!"
+      },
+      {
+        "emoji": "🦷",
+        "title": "Crushing teeth",
+        "text": "My teeth were big, blunt and built for crushing — turtles, shells and bones. Scientists estimate my bite force was enormous."
+      },
+      {
+        "emoji": "🦖",
+        "title": "Dino on the menu",
+        "text": "Teeth marks on dinosaur bones show that dinosaurs were on my menu. I lurked in rivers and swamps waiting for a drink to walk by."
+      },
+      {
+        "emoji": "🌊",
+        "title": "Water ambush",
+        "text": "I lived in coastal swamps and rivers along the Western Interior Seaway, hunting like a modern crocodile — but much bigger."
+      },
+      {
+        "emoji": "🕰️",
+        "title": "Slow and steady",
+        "text": "One study suggests I grew slowly like a modern crocodile and may have lived up to 50 years."
+      }
+    ],
+    "sizeCompare": "Longer than a school bus and about as heavy as 3 family cars.",
+    "sources": [
+      {
+        "label": "Wikipedia — Deinosuchus",
+        "url": "https://en.wikipedia.org/wiki/Deinosuchus"
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "section": "dinos",
+    "slug": "dunkleosteus",
+    "name": "Dunkleosteus",
+    "scientificName": "Dunkleosteus terrelli",
+    "say": "DUN-kul-OSS-tee-us",
+    "meaning": "Dunkle's bone",
+    "group": "Placoderm (armoured fish)",
+    "isDinosaur": false,
+    "period": "Late Devonian",
+    "era": "devonian",
+    "lived": "About 382–358 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 3.4–4.1 m (11–13.5 ft) for adults",
+    "weight": "About 1–2 tonnes (2,200–4,400 lb) — estimate",
+    "where": "Ohio, USA & Europe",
+    "alt": "Chibi slate-blue Dunkleosteus armoured fish model with big plate jaws and a round base",
+    "intro": "Hi, I'm Dunkleosteus, the armour-plated terror of the Devonian seas! I lived before the first dinosaurs, when fish ruled the oceans. My bite was one of the strongest of any fish ever.",
+    "wowFacts": [
+      {
+        "emoji": "🪨",
+        "title": "Armoured head",
+        "text": "My head and front body were covered in thick bony plates. I was a placoderm — a 'plate-skinned' fish."
+      },
+      {
+        "emoji": "✂️",
+        "title": "Shear blades",
+        "text": "I had no real teeth! Instead, my jaws had bony tooth plates that sharpened against each other like self-sharpening scissors."
+      },
+      {
+        "emoji": "💪",
+        "title": "Bone-crunching bite",
+        "text": "Scientists estimate I could bite with a force of several thousand newtons — enough to crunch through armoured prey."
+      },
+      {
+        "emoji": "⚡",
+        "title": "Fast jaws",
+        "text": "My jaws could open and close super quickly, making me one of the first fast-striking giant predators."
+      },
+      {
+        "emoji": "🕰️",
+        "title": "Before the dinosaurs",
+        "text": "I lived in the Devonian period, the 'Age of Fishes', around 360 million years ago — long before any dinosaur existed."
+      }
+    ],
+    "sizeCompare": "As long as a small car and about as heavy as a family car.",
+    "sources": [
+      {
+        "label": "Wikipedia — Dunkleosteus",
+        "url": "https://en.wikipedia.org/wiki/Dunkleosteus"
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "section": "dinos",
+    "slug": "coelophysis",
+    "name": "Coelophysis",
+    "scientificName": "Coelophysis bauri",
+    "say": "SEE-loh-FY-sis",
+    "meaning": "hollow form",
+    "group": "Coelophysid theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Triassic",
+    "era": "triassic",
+    "lived": "About 215–201 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 2.5–3 m (8–10 ft)",
+    "weight": "About 15–25 kg (33–55 lb)",
+    "where": "Southwestern USA",
+    "alt": "Chibi dusty-pink Coelophysis model, a slim little runner on a round base",
+    "intro": "Hi, I'm Coelophysis! I was one of the very first dinosaurs — small, quick and light as a feather (well, hollow-boned!). Hundreds of my skeletons were found together in one place!",
+    "wowFacts": [
+      {
+        "emoji": "🦴",
+        "title": "Hollow bones",
+        "text": "My name means 'hollow form' because my vertebrae were hollow. Hollow bones made me light on my feet — and fast!"
+      },
+      {
+        "emoji": "🏃",
+        "title": "Fast little hunter",
+        "text": "I had a slender body, long legs and a long tail for balance. I probably chased insects, lizards and other small animals."
+      },
+      {
+        "emoji": "🦴",
+        "title": "Ghost Ranch bonanza",
+        "text": "In 1947, scientists found hundreds of Coelophysis skeletons jumbled together at Ghost Ranch, New Mexico — one of the biggest dinosaur bonebeds ever found."
+      },
+      {
+        "emoji": "🕰️",
+        "title": "Dino pioneer",
+        "text": "I lived in the Late Triassic, about 215–201 million years ago, when dinosaurs were just getting started."
+      },
+      {
+        "emoji": "🦷",
+        "title": "Tiny sharp teeth",
+        "text": "I had many small, sharp teeth — ideal for gripping small prey and insects."
+      }
+    ],
+    "sizeCompare": "As long as a bicycle and about as heavy as a medium-size dog.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Coelophysis",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/coelophysis.html"
+      },
+      {
+        "label": "Wikipedia — Coelophysis",
+        "url": "https://en.wikipedia.org/wiki/Coelophysis"
+      }
+    ]
+  },
+  {
+    "number": 34,
+    "section": "dinos",
+    "slug": "oviraptor",
+    "name": "Oviraptor",
+    "scientificName": "Oviraptor philoceratops",
+    "say": "oh-vih-RAP-tor",
+    "meaning": "egg thief",
+    "group": "Oviraptorid theropod dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 75–71 million years ago",
+    "diet": "Omnivore",
+    "dietNote": "probably",
+    "length": "About 1.6–2 m (5–6.5 ft)",
+    "weight": "About 33–40 kg (73–88 lb)",
+    "where": "Mongolia (Gobi Desert)",
+    "alt": "Chibi rose-pink Oviraptor model with a crest and feathers, on a round base",
+    "intro": "Hi, I'm Oviraptor! My name means 'egg thief', but I was innocent! Scientists found my fossil lying over my own nest — I was protecting my eggs, not stealing them.",
+    "wowFacts": [
+      {
+        "emoji": "🥚",
+        "title": "Egg thief — NOT!",
+        "text": "In 1923, an expedition found my fossil lying across a nest of eggs near Protoceratops bones, so they named me 'egg thief'. Later, nests with baby oviraptorids inside proved the eggs were my own!"
+      },
+      {
+        "emoji": "🦜",
+        "title": "Parrot beak",
+        "text": "I had a toothless, parrot-like beak and strong jaws for crushing and slicing food."
+      },
+      {
+        "emoji": "🪶",
+        "title": "Fluffy tail",
+        "text": "My arms carried long feathers and my tail ended in a fan of feathers, like a bird's. I'm a close dinosaur relative of birds."
+      },
+      {
+        "emoji": "🍽️",
+        "title": "What did I eat?",
+        "text": "With that beak I was probably an omnivore — eating plants, small animals, and maybe eggs or shellfish."
+      },
+      {
+        "emoji": "👑",
+        "title": "Crested head",
+        "text": "I had a low crest on my snout. My close relatives had much taller, fancier crests."
+      }
+    ],
+    "sizeCompare": "As long as a bicycle and about as heavy as a big, cuddly dog (33–40 kg).",
+    "sources": [
+      {
+        "label": "Natural History Museum — Oviraptor",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/oviraptor.html"
+      },
+      {
+        "label": "Wikipedia — Oviraptor",
+        "url": "https://en.wikipedia.org/wiki/Oviraptor"
+      }
+    ]
+  },
+  {
+    "number": 35,
+    "section": "dinos",
+    "slug": "pachyrhinosaurus",
+    "name": "Pachyrhinosaurus",
+    "scientificName": "Pachyrhinosaurus canadensis",
+    "say": "PACK-ee-RY-noh-SOR-us",
+    "meaning": "thick-nosed lizard",
+    "group": "Ceratopsian dinosaur",
+    "isDinosaur": true,
+    "period": "Late Cretaceous",
+    "era": "cretaceous",
+    "lived": "About 74–69 million years ago",
+    "diet": "Plant-eater",
+    "length": "About 5–8 m (16–26 ft)",
+    "weight": "About 2–4 tonnes (2.2–4.4 tons)",
+    "where": "Alberta, Canada & Alaska",
+    "alt": "Chibi sandy-beige Pachyrhinosaurus model with a bumpy nose boss and frill, on a round base",
+    "intro": "Hi, I'm Pachyrhinosaurus! Instead of a big nose horn, I had a huge bony boss on my nose — like a built-in helmet! I lived in the far north and maybe even in herds.",
+    "wowFacts": [
+      {
+        "emoji": "👃",
+        "title": "Nose boss",
+        "text": "No nose horn for me! Instead I had a giant flattened bony boss over my nose — in one specimen it was 43 cm (17 in) across — plus a smaller boss over my eyes."
+      },
+      {
+        "emoji": "👑",
+        "title": "Fancy frill",
+        "text": "My frill had horn-like spikes and hooks, and different species had different frill decorations. Probably great for showing off."
+      },
+      {
+        "emoji": "🦬",
+        "title": "Herd life",
+        "text": "At Pipestone Creek in Alberta, thousands of Pachyrhinosaurus bones were found together — young and old. They may have died crossing a river in a flood, suggesting we lived in herds."
+      },
+      {
+        "emoji": "🥶",
+        "title": "Northern dino",
+        "text": "One species, Pachyrhinosaurus perotorum, lived in Alaska — far north, with dark winters. It may be the northernmost ceratopsian ever found!"
+      },
+      {
+        "emoji": "🌿",
+        "title": "Plant chopper",
+        "text": "I had a beak and tightly packed teeth for chopping tough plants."
+      }
+    ],
+    "sizeCompare": "As long as a large van and about as heavy as 2 family cars.",
+    "sources": [
+      {
+        "label": "Natural History Museum — Pachyrhinosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/pachyrhinosaurus.html"
+      },
+      {
+        "label": "Wikipedia — Pachyrhinosaurus",
+        "url": "https://en.wikipedia.org/wiki/Pachyrhinosaurus"
+      }
+    ]
+  },
+  {
+    "number": 36,
+    "section": "dinos",
+    "slug": "titanoboa",
+    "name": "Titanoboa",
+    "scientificName": "Titanoboa cerrejonensis",
+    "say": "TIE-tan-oh-BOH-uh",
+    "meaning": "titanic boa",
+    "group": "Boid snake (not a dinosaur)",
+    "isDinosaur": false,
+    "period": "Paleocene (after the dinosaurs)",
+    "era": "paleocene",
+    "lived": "About 60–58 million years ago",
+    "diet": "Meat-eater",
+    "length": "About 12.8–14.3 m (42–47 ft)",
+    "weight": "About 730–1,135 kg (1,600–2,500 lb)",
+    "where": "Colombia (Cerrejón coal mine)",
+    "alt": "Chibi emerald-green Titanoboa model coiled up on a round base",
+    "intro": "Hsss! I'm Titanoboa — the biggest snake that ever slithered! I lived in warm tropical forests just after the dinosaurs disappeared, and I was longer than a school bus.",
+    "wowFacts": [
+      {
+        "emoji": "📏",
+        "title": "Bus-length snake",
+        "text": "I was about 12.8 m (42 ft) long — maybe up to 14.3 m (47 ft). That's about as long as a T-Rex from nose to tail!"
+      },
+      {
+        "emoji": "⚖️",
+        "title": "Heavyweight",
+        "text": "I weighed around 730–1,135 kg (1,600–2,500 lb) — heavier than two grand pianos!"
+      },
+      {
+        "emoji": "🏭",
+        "title": "Coal-mine discovery",
+        "text": "Scientists found 186 fossils of me in the Cerrejón coal mines of Colombia in the early 2000s. They named me in 2009."
+      },
+      {
+        "emoji": "🥵",
+        "title": "Climate clue",
+        "text": "Big cold-blooded snakes need warm weather. My size hints that the tropical forests of South America were even warmer 60 million years ago."
+      },
+      {
+        "emoji": "🌿",
+        "title": "Swamp hunter",
+        "text": "I lived in wetlands and forests alongside giant turtles and crocodile relatives. I probably ambushed fish and other animals in the water."
+      }
+    ],
+    "sizeCompare": "Longer than a school bus and heavier than 2 grand pianos!",
+    "sources": [
+      {
+        "label": "Wikipedia — Titanoboa",
+        "url": "https://en.wikipedia.org/wiki/Titanoboa"
+      }
+    ]
+  }
+]
