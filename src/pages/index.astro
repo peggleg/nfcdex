@@ -30,8 +30,7 @@ const c = (slug: string) => getSwatch(slug);
         <p class="hero__badge hero-enter" style="--d:0.05s">🦕 {total} prehistoric pals to meet</p>
         <h1 id="hero-title" class="hero__title hero-enter" style="--d:0.12s">
           Tap a tag.<br />
-          Meet a
-          <span class="hero__highlight">
+          Meet a&nbsp;<span class="hero__highlight">
             dinosaur.
             <svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true">
               <path d="M4 14 C 48 4, 82 20, 126 11 S 214 4, 296 12" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"></path>
@@ -187,7 +186,7 @@ const c = (slug: string) => getSwatch(slug);
   }
 
   .hero__title {
-    font-size: clamp(3rem, 6.2vw, 5.35rem);
+    font-size: clamp(3rem, 6.2vw, 5.05rem);
     font-weight: 700;
     line-height: 0.97;
     letter-spacing: -0.025em;
