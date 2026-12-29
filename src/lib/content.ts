@@ -38,6 +38,11 @@ export interface Dino {
   wowFacts: WowFact[];
   sizeCompare: string;
   sources: Source[];
+  extraModel?: {
+    image: string;
+    label: string;
+    alt: string;
+  };
 }
 
 export interface Section {
@@ -186,6 +191,15 @@ export function apiDino(d: Dino) {
     sizeCompare: d.sizeCompare,
     url: `https://nfcdex.com/${d.section}/${d.slug}/`,
     image: `https://nfcdex.com/images/models/${d.slug}.webp`,
+    extraModels: d.extraModel
+      ? [
+          {
+            image: `https://nfcdex.com/images/models/${d.extraModel.image}.webp`,
+            label: d.extraModel.label,
+            alt: d.extraModel.alt,
+          },
+        ]
+      : [],
     sources: d.sources,
   };
 }

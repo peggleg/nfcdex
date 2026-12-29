@@ -13,10 +13,10 @@ const pals = ['triceratops', 'stegosaurus', 'pteranodon'].map((slug) => getDino(
   <section class="lost">
     <div class="wrap lost__inner">
       <div class="lost__egg" aria-hidden="true">🥚</div>
-      <p class="eyebrow">404 — page not found</p>
+      <p class="eyebrow">404: page not found</p>
       <h1>This dino is still hiding in its egg!</h1>
       <p class="lost__text">
-        We couldn’t find that page. Maybe it hasn’t hatched yet. Try tapping back to the herd instead.
+        We couldn’t find that page. Maybe it hasn’t hatched yet. Head back to the dinosaurs or go to the home page.
       </p>
       <div class="lost__actions">
         <a class="btn btn--primary" href="/dinos/">Meet the dinosaurs <span aria-hidden="true">→</span></a>
@@ -24,7 +24,7 @@ const pals = ['triceratops', 'stegosaurus', 'pteranodon'].map((slug) => getDino(
       </div>
 
       <div class="lost__pals">
-        <h2>While you’re here, say hello to…</h2>
+        <h2>Try one of these instead</h2>
         <div class="dino-grid lost__grid">
           {pals.map((dino) => <DinoCard dino={dino} />)}
         </div>

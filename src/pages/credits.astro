@@ -24,10 +24,10 @@ const items = [...dinos].sort((a, b) => a.number - b.number);
         <p class="eyebrow">Thank-yous & licences</p>
         <h1>Picture credits</h1>
         <p class="credits__lead">
-          The cute chibi models are our own NFCdex renders. The real-world pictures are openly
-          licensed artworks by brilliant palaeoartists and illustrators, shared through Wikimedia
-          Commons. Licences like CC BY and CC BY-SA let everyone reuse and remix their work — as
-          long as the creator gets credit. So here it is!
+          The chibi models are our own NFCdex renders. The real-world pictures are openly
+          licensed artworks by palaeoartists and illustrators, shared through Wikimedia
+          Commons. Licences such as CC BY and CC BY-SA allow anyone to reuse and remix the
+          work as long as the creator is credited.
         </p>
         <div class="credits__notes">
           <p><span aria-hidden="true">🎨</span> <strong>Chibi model renders:</strong> © NFCdex.</p>
@@ -53,7 +53,7 @@ const items = [...dinos].sort((a, b) => a.number - b.number);
                     <span class="credit__sci">{dino.scientificName}</span>
                   </p>
                   <p class="credit__ref">
-                    <strong>{ref.caption}</strong> — art by <strong>{ref.author}</strong>, licensed under{' '}
+                    <strong>{ref.caption}</strong>. Art by <strong>{ref.author}</strong>, licensed under{' '}
                     {
                       ref.licenseUrl ? (
                         <a href={ref.licenseUrl} target="_blank" rel="noopener noreferrer">{ref.license}</a>

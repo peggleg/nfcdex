@@ -73,15 +73,18 @@
     "number": 6,
     "slug": "velociraptor",
     "name": "Velociraptor",
-    "render": "06_velociraptor.png",
+    "render": "25_velociraptor_v4.png",
     "avg": [
-      176,
-      134,
-      104
+      88,
+      147,
+      148
     ],
-    "h": 25,
-    "s": 31,
-    "l": 55
+    "h": 181,
+    "s": 26,
+    "l": 46,
+    "extraRenders": [
+      "06_velociraptor.png"
+    ]
   },
   {
     "number": 7,
@@ -337,20 +340,6 @@
   },
   {
     "number": 25,
-    "slug": "velociraptor-feathered",
-    "name": "Velociraptor (Feathered)",
-    "render": "25_velociraptor_v4.png",
-    "avg": [
-      88,
-      147,
-      148
-    ],
-    "h": 181,
-    "s": 26,
-    "l": 46
-  },
-  {
-    "number": 26,
     "slug": "quetzalcoatlus",
     "name": "Quetzalcoatlus",
     "render": "26_quetzalcoatlus.png",
@@ -364,7 +353,7 @@
     "l": 53
   },
   {
-    "number": 27,
+    "number": 26,
     "slug": "baryonyx",
     "name": "Baryonyx",
     "render": "27_baryonyx.png",
@@ -378,7 +367,7 @@
     "l": 54
   },
   {
-    "number": 28,
+    "number": 27,
     "slug": "ceratosaurus",
     "name": "Ceratosaurus",
     "render": "28_ceratosaurus.png",
@@ -392,7 +381,7 @@
     "l": 53
   },
   {
-    "number": 29,
+    "number": 28,
     "slug": "amargasaurus",
     "name": "Amargasaurus",
     "render": "29_amargasaurus.png",
@@ -406,7 +395,7 @@
     "l": 57
   },
   {
-    "number": 30,
+    "number": 29,
     "slug": "protostega",
     "name": "Protostega",
     "render": "30_protostega.png",
@@ -420,7 +409,7 @@
     "l": 52
   },
   {
-    "number": 31,
+    "number": 30,
     "slug": "deinosuchus",
     "name": "Deinosuchus",
     "render": "31_deinosuchus.png",
@@ -434,7 +423,7 @@
     "l": 46
   },
   {
-    "number": 32,
+    "number": 31,
     "slug": "dunkleosteus",
     "name": "Dunkleosteus",
     "render": "32_dunkleosteus.png",
@@ -448,7 +437,7 @@
     "l": 45
   },
   {
-    "number": 33,
+    "number": 32,
     "slug": "coelophysis",
     "name": "Coelophysis",
     "render": "33_coelophysis.png",
@@ -462,7 +451,7 @@
     "l": 64
   },
   {
-    "number": 34,
+    "number": 33,
     "slug": "oviraptor",
     "name": "Oviraptor",
     "render": "34_oviraptor.png",
@@ -476,7 +465,7 @@
     "l": 56
   },
   {
-    "number": 35,
+    "number": 34,
     "slug": "pachyrhinosaurus",
     "name": "Pachyrhinosaurus",
     "render": "35_pachyrhinosaurus.png",
@@ -490,7 +479,7 @@
     "l": 56
   },
   {
-    "number": 36,
+    "number": 35,
     "slug": "titanoboa",
     "name": "Titanoboa",
     "render": "36_titanoboa.png",

@@ -14,7 +14,7 @@ const total = items.length;
 ---
 
 <BaseLayout
-  title={`${section.headline} — ${section.title} | NFCdex`}
+  title={`${section.headline} | NFCdex`}
   description={section.blurb}
   active="dinos"
 >
@@ -34,8 +34,8 @@ const total = items.length;
           <p class="collection__hint">
             <span class="collection__hintbadge" aria-hidden="true">🤫</span>
             <span>
-              Psst — some of these prehistoric pals aren't true dinosaurs. Look for the
-              <strong>“Not a dino!”</strong> sticker on their card to find out who.
+              A few of these prehistoric animals aren't true dinosaurs. Look for the
+              <strong>“Not a dino!”</strong> sticker on the card to find out which ones.
             </span>
           </p>
         </div>
@@ -101,7 +101,7 @@ const total = items.length;
 
       <div class="empty" id="dino-empty" hidden>
         <span class="empty__emoji" aria-hidden="true">🥚</span>
-        <h2>No dinos here — yet!</h2>
+        <h2>No dinos found</h2>
         <p>Try a different name or clear the filters to see all {total} explorers.</p>
         <button class="btn btn--small" type="button" id="clear-filters">Show all dinos</button>
       </div>

@@ -50,14 +50,14 @@
     "caption": "Life reconstruction of Ankylosaurus magniventris"
   },
   "velociraptor": {
-    "title": "The christmas velociraptor by durbed.jpg",
-    "author": "Durbed",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_christmas_velociraptor_by_durbed.jpg",
+    "title": "Velociraptor Restoration.png",
+    "author": "Fred Wierum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
     "width": 960,
-    "height": 451,
-    "caption": "Life reconstruction of Velociraptor"
+    "height": 589,
+    "caption": "Feathered life reconstruction of Velociraptor"
   },
   "spinosaurus": {
     "title": "S. aegyptiacus eating a R. tuberculatus. Life restoration.png",
@@ -238,16 +238,6 @@
     "width": 960,
     "height": 540,
     "caption": "Life reconstruction of Dimetrodon grandis"
-  },
-  "velociraptor-feathered": {
-    "title": "Velociraptor Restoration.png",
-    "author": "Fred Wierum",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
-    "width": 960,
-    "height": 589,
-    "caption": "Feathered life reconstruction of Velociraptor"
   },
   "quetzalcoatlus": {
     "title": "Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png",

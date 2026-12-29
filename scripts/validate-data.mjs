@@ -16,7 +16,9 @@ export function validateData() {
   const eras = readJson('src/data/eras.json');
   const modelMap = readJson('src/data/model-map.json');
 
-  if (!Array.isArray(dinos) || dinos.length !== 36) fail(`expected 36 dino entries, got ${dinos?.length}`);
+  if (!Array.isArray(dinos) || dinos.length !== 35) fail(`expected 35 dino entries, got ${dinos?.length}`);
+  const raptors = (dinos || []).filter((d) => d.name.toLowerCase().includes('velociraptor'));
+  if (raptors.length !== 1) fail(`expected exactly 1 Velociraptor entry, got ${raptors.length}`);
   if (!Array.isArray(eras) || eras.length < 5) fail('eras.json looks incomplete');
 
   const eraIds = new Set(eras.map((e) => e.id));
@@ -57,9 +59,15 @@ export function validateData() {
     if (!colors[d.slug]) fail(`${where}: missing colour entry`);
     if (!fs.existsSync(path.join(root, 'src/assets/models', `${d.slug}.png`))) fail(`${where}: missing model render`);
     if (!fs.existsSync(path.join(root, 'src/assets/refs', `${d.slug}.webp`))) fail(`${where}: missing reference image`);
+    if (d.extraModel) {
+      for (const key of ['image', 'label', 'alt']) if (!d.extraModel[key]) fail(`${where}: extraModel missing ${key}`);
+      if (d.extraModel && !fs.existsSync(path.join(root, 'src/assets/models', `${d.extraModel.image}.png`))) fail(`${where}: missing extra model render`);
+    }
   });
 
-  for (let n = 1; n <= 36; n++) if (!numbers.has(n)) fail(`missing entry number ${n}`);
+  for (let n = 1; n <= 35; n++) if (!numbers.has(n)) fail(`missing entry number ${n}`);
+
+  if (modelMap.length !== dinos.length) fail(`model-map has ${modelMap.length} entries, expected ${dinos.length}`);
 
   // model-map.json (source manifest copy) must line up with data
   for (const m of modelMap) {
@@ -79,7 +87,7 @@ export function validateData() {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const res = validateData();
-  if (res.ok) console.log(`Data OK — ${res.counts.dinos} dinos, ${res.counts.sections} section(s), ${res.counts.refs} reference credits.`);
+  if (res.ok) console.log(`Data OK: ${res.counts.dinos} dinos, ${res.counts.sections} section(s), ${res.counts.refs} reference credits.`);
   else {
     console.error(`Data validation failed (${res.problems.length}):\n- ${res.problems.join('\n- ')}`);
     process.exit(1);

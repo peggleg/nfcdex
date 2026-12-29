@@ -5,7 +5,7 @@ import DinoCard from '../components/DinoCard.astro';
 import { dinos, getDino, getSwatch, SITE } from '../lib/content';
 import { modelImage } from '../lib/images';
 
-const featuredSlugs = ['t-rex', 'triceratops', 'velociraptor-feathered', 'stegosaurus', 'pteranodon', 'mosasaurus'];
+const featuredSlugs = ['t-rex', 'triceratops', 'velociraptor', 'stegosaurus', 'pteranodon', 'mosasaurus'];
 const featured = featuredSlugs.map((slug) => getDino(slug));
 const total = dinos.length;
 
@@ -20,8 +20,8 @@ const c = (slug: string) => getSwatch(slug);
 ---
 
 <BaseLayout
-  title="NFCdex — Tap a tag. Meet a dinosaur."
-  description="NFCdex turns NFC-tagged chibi dinosaur models into a pocket field guide for kids: tap your phone on a model and meet its prehistoric story, facts and real-world pictures."
+  title="NFCdex | Tap a tag. Meet a dinosaur."
+  description="A kid-friendly field guide for NFC-tagged chibi dinosaur models. Tap your phone on a model to open its page with facts, stories and pictures."
   active="home"
 >
   <section class="hero" aria-labelledby="hero-title">
@@ -39,16 +39,16 @@ const c = (slug: string) => getSwatch(slug);
           </span>
         </h1>
         <p class="hero__lead hero-enter" style="--d:0.2s">
-          Every NFCdex model hides a tiny secret. Tap your phone on the tag in its base and
-          the prehistoric pal in your hand comes to life — with facts, wow stories and what
-          scientists think it really looked like.
+          Each NFCdex model has a small NFC tag in its base. Tap your phone on the tag to
+          open a page about that dinosaur, with quick facts, stories and pictures of what
+          scientists think it looked like.
         </p>
         <div class="hero__actions hero-enter" style="--d:0.28s">
           <a class="btn btn--primary" href="/dinos/">Meet the dinosaurs <span aria-hidden="true">→</span></a>
           <a class="btn" href="#how-it-works">How it works</a>
         </div>
         <p class="hero__note hero-enter" style="--d:0.36s">
-          <span aria-hidden="true">📱</span> No app needed — just tap your phone on the tag.
+          <span aria-hidden="true">📱</span> No app needed. Just tap your phone on the tag.
         </p>
       </div>
 
@@ -82,10 +82,10 @@ const c = (slug: string) => getSwatch(slug);
     <div class="wrap">
       <div class="how__head">
         <p class="eyebrow">How it works</p>
-        <h2 id="how-title" class="section-title">From pocket to prehistoric in 3 taps</h2>
+        <h2 id="how-title" class="section-title">Three steps to meet your dinosaur</h2>
         <p class="how__lead">
-          No batteries, no pairing, no grown-up required. Each NFCdex model has a tiny NFC tag
-          tucked into its base — your phone does the rest.
+          No batteries and no pairing. Each NFCdex model has a small NFC tag in its base,
+          and your phone reads it.
         </p>
       </div>
       <ol class="steps">
@@ -93,23 +93,23 @@ const c = (slug: string) => getSwatch(slug);
           <span class="step__num" aria-hidden="true">1</span>
           <span class="step__icon" aria-hidden="true">🔍</span>
           <h3>Find the tag</h3>
-          <p>Look underneath your model — there's a little tap spot built into the round base.</p>
+          <p>The NFC tag is built into the round base of your model.</p>
         </li>
         <li class="step" style="--tint: var(--sky-soft);">
           <span class="step__num" aria-hidden="true">2</span>
           <span class="step__icon" aria-hidden="true">📲</span>
           <h3>Tap your phone</h3>
-          <p>Hold the top of your phone near the base. It takes a second — no app to download.</p>
+          <p>Hold the top of your phone near the base for a second. You don't need to download an app.</p>
         </li>
         <li class="step" style="--tint: var(--leaf-soft);">
           <span class="step__num" aria-hidden="true">3</span>
           <span class="step__icon" aria-hidden="true">🦕</span>
           <h3>Say hello!</h3>
-          <p>Your phone opens your dino's very own page: quick facts, wow stories and real-world pictures.</p>
+          <p>Your phone opens your dinosaur's page with quick facts, stories and pictures.</p>
         </li>
       </ol>
       <p class="how__note">
-        <span aria-hidden="true">💡</span> Your phone needs NFC switched on — most modern phones have it. A link will also pop up on screen, so just tap it if your phone asks.
+        <span aria-hidden="true">💡</span> Your phone needs NFC turned on, and most modern phones have it. If a link pops up on screen, tap it to open the page.
       </p>
     </div>
   </section>
@@ -118,7 +118,7 @@ const c = (slug: string) => getSwatch(slug);
     <div class="wrap">
       <div class="featured__head">
         <div>
-          <p class="eyebrow">Say hello to…</p>
+          <p class="eyebrow">Featured</p>
           <h2 id="featured-title" class="section-title">A few of our favourites</h2>
         </div>
         <a class="btn btn--small featured__all" href="/dinos/">See all {total} dinosaurs <span aria-hidden="true">→</span></a>
@@ -133,11 +133,11 @@ const c = (slug: string) => getSwatch(slug);
     <div class="wrap">
       <div class="more__card">
         <div>
-          <p class="eyebrow">More to explore</p>
-          <h2 id="more-title" class="section-title">Dinosaurs are just the start.</h2>
+          <p class="eyebrow">More collections</p>
+          <h2 id="more-title" class="section-title">New collections are on the way</h2>
           <p class="more__text">
-            Dinosaurs are Collection 01. As new NFCdex models are made, every new collection
-            gets its own section — same tap, brand-new stories.
+            Dinosaurs are Collection 01. When new NFCdex collections arrive, each one will
+            get its own section on this site.
           </p>
         </div>
         <div class="more__egg" aria-hidden="true">

@@ -2,11 +2,11 @@
 
 **Tap a tag. Meet a dinosaur.** A kid-friendly field guide for NFC-tagged chibi models, living at [nfcdex.com](https://nfcdex.com).
 
-Each NFCdex model has an NFC tag in its base that opens its own page — e.g. `https://nfcdex.com/dinos/t-rex/` — with quick facts, wow stories, a real-world picture and a "where in time" timeline. Dinosaurs are **Collection 01**; new collections get their own section without changing the URL scheme.
+Each NFCdex model has an NFC tag in its base that opens its dinosaur's page, for example `https://nfcdex.com/dinos/t-rex/`. Every page has quick facts, stories, a real-world picture and a timeline. Dinosaurs are **Collection 01**; new collections get their own section without changing the URL scheme.
 
 ## What's here
 
-- 36 pages under `/dinos/<slug>/` (35 prehistoric animals + a separate feathered Velociraptor model).
+- 35 pages under `/dinos/<slug>/` (35 prehistoric animals). The classic and feathered Velociraptor models are two products that share one page: both tags point to `/dinos/velociraptor/`.
 - A searchable, filterable collection page at `/dinos/` (diet + time period filters, "Surprise me!").
 - A home page explaining how the NFC tap works, a 404 page and a full picture-credits page at `/credits/`.
 - Static JSON for future mobile apps: `/api/dinos.json` and `/api/dinos/<slug>.json` (CORS-enabled).
@@ -66,7 +66,7 @@ tests/data.test.mjs        # `npm test`
 
 ## Adding a new model
 
-1. Pick a permanent, lowercase, kebab-case **slug** (it goes on the NFC tag — never change it afterwards; use Cloudflare redirects if a page ever moves).
+1. Pick a permanent, lowercase, kebab-case **slug** (it goes on the NFC tag, so never change it afterwards; use Cloudflare redirects if a page ever moves).
 2. Add `src/assets/models/<slug>.png` (square transparent render preferred) and an openly licensed `src/assets/refs/<slug>.webp`.
 3. Add the entry to `src/data/dinos.json` (copy an existing one; every field is required by `npm run check`).
 4. Add the picture credit to `src/data/references.json` and a colour entry to `src/data/colors.json`.
@@ -74,6 +74,8 @@ tests/data.test.mjs        # `npm test`
 6. Run `npm run check && npm test && npm run build`.
 
 The page, collection card, credits entry, sitemap URL and JSON endpoints are all generated automatically.
+
+If a second model is the same animal (like the classic and feathered Velociraptor), do not add a second entry. Keep one entry and add an optional `extraModel` object with the second render's file key, label and alt text. The detail page shows both renders and both models link to the same URL.
 
 ## Adding a new collection (not dinosaurs)
 
@@ -87,7 +89,7 @@ The site is section-driven. A new collection (e.g. animals, robots, vehicles) is
 ## Pictures & credits
 
 - **Chibi model renders:** © NFCdex (our own renders).
-- **Real-world pictures:** openly licensed artworks from Wikimedia Commons — only public domain / CC0 / CC BY / CC BY-SA, never NC or ND. Each file's title, author, licence, licence URL and source page live in `src/data/references.json`. Credits are shown on every dino page and collected at `/credits/`.
+- **Real-world pictures:** openly licensed artworks from Wikimedia Commons (only public domain / CC0 / CC BY / CC BY-SA, never NC or ND). Each file's title, author, licence, licence URL and source page live in `src/data/references.json`. Credits are shown on every dino page and collected at `/credits/`.
 - Facts cite their sources on each page (Natural History Museum Dino Directory, Smithsonian Ocean, Wikipedia).
 
 ## Deploy to Cloudflare Pages
@@ -106,7 +108,7 @@ Then:
 
 1. Add custom domains `nfcdex.com` (and `www.nfcdex.com`, redirected to the apex by `public/_redirects`; if Cloudflare's domain-level redirect isn't picked up from `_redirects`, set a Redirect Rule from `www` to apex in the dashboard).
 2. Enable **Always Use HTTPS** (and optionally HSTS / DNSSEC in the Cloudflare dashboard).
-3. That's it — `public/_headers` sets basic security headers, immutable caching for `/_astro/*`, a week's cache for `/images/*`, and CORS for `/api/*`.
+3. That's it. `public/_headers` sets basic security headers, immutable caching for `/_astro/*`, a week's cache for `/images/*`, and CORS for `/api/*`.
 
 Tag URLs to write: `https://nfcdex.com/dinos/<slug>/` (with trailing slash). Write tags only once the production URL is live.
 

@@ -30,10 +30,10 @@
     "deep": "#7a593e"
   },
   "velociraptor": {
-    "base": "#b28f76",
-    "tint": "#efe7e1",
-    "pop": "#c89774",
-    "deep": "#7d573b"
+    "base": "#7bacad",
+    "tint": "#e2eeee",
+    "pop": "#77c4c5",
+    "deep": "#3e797a"
   },
   "spinosaurus": {
     "base": "#81a2a7",
@@ -143,12 +143,6 @@
     "pop": "#7798c5",
     "deep": "#3e577a"
   },
-  "velociraptor-feathered": {
-    "base": "#7bacad",
-    "tint": "#e2eeee",
-    "pop": "#77c4c5",
-    "deep": "#3e797a"
-  },
   "quetzalcoatlus": {
     "base": "#af9079",
     "tint": "#eee7e2",
@@ -214,5 +208,11 @@
     "tint": "#e2eeea",
     "pop": "#77c5a7",
     "deep": "#3e7a63"
+  },
+  "velociraptor-classic": {
+    "base": "#b28f76",
+    "tint": "#efe7e1",
+    "pop": "#c89774",
+    "deep": "#7d573b"
   }
 }
