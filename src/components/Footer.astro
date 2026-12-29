@@ -1,0 +1,28 @@
+---
+import Logo from './Logo.astro';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__main">
+      <div>
+        <a class="brand" href="/" aria-label="NFCdex home">
+          <Logo class="brand__mark" />
+          <span>nfcdex</span>
+        </a>
+        <p class="site-footer__tag">A pocket field guide for your NFCdex models.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="/dinos/">Dinosaurs</a>
+        <a href="/#how-it-works">How it works</a>
+        <a href="/credits/">Picture credits</a>
+        <a href="/api/dinos.json">Dino data (JSON)</a>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© {year} NFCdex. Model renders are our own. Reference pictures are openly licensed, see <a href="/credits/">credits</a>.</p>
+      <p>Tap, learn and roar 🦕</p>
+    </div>
+  </div>
+</footer>

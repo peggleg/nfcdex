@@ -1,0 +1,1125 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DinoCard from '../../components/DinoCard.astro';
+import {
+  dinos,
+  sections,
+  getReference,
+  getSwatch,
+  getEra,
+  eras,
+  dietEmoji,
+  neighbours,
+  type Dino,
+} from '../../lib/content';
+import { modelImage, refImage } from '../../lib/images';
+
+export function getStaticPaths() {
+  return dinos.map((dino) => ({
+    params: { section: dino.section, slug: dino.slug },
+    props: { dino },
+  }));
+}
+
+interface Props {
+  dino: Dino;
+}
+
+const { dino } = Astro.props;
+const section = sections[dino.section];
+const swatch = getSwatch(dino.slug);
+const ref = getReference(dino.slug);
+const era = getEra(dino.era);
+const sorted = [...dinos].sort((a, b) => a.number - b.number);
+const index = sorted.findIndex((d) => d.slug === dino.slug);
+const prev = sorted[(index - 1 + sorted.length) % sorted.length];
+const next = sorted[(index + 1) % sorted.length];
+const related = neighbours(dino.slug, 4);
+
+// Time bar: proportional slices from the Devonian to the end of the Paleocene.
+const T_START = 419;
+const T_END = 56;
+const T_SPAN = T_START - T_END;
+const segments = eras.map((e) => ({
+  ...e,
+  width: ((e.start - e.end) / T_SPAN) * 100,
+}));
+
+const livedClean = dino.lived.replace(/^About\s+/i, '');
+const description = `${dino.name} (${dino.scientificName}) for curious explorers: lived ${livedClean}, ${dino.length.toLowerCase()}, ${dino.weight.toLowerCase()}. ${dino.intro}`;
+const pageTitle = `${dino.name} (${dino.scientificName}) | NFCdex`;
+const sectionHref = `/${section.slug}/`;
+---
+
+<BaseLayout title={pageTitle} description={description} active="dinos" type="article">
+  <article
+    class="dino"
+    style={`--tint:${swatch.tint};--pop:${swatch.pop};--deep:${swatch.deep};--era:${era.color};--era-tint:${era.tint};`}
+  >
+    <div class="wrap">
+      <nav class="dino__crumbs" aria-label="Breadcrumb">
+        <a href={sectionHref}><span aria-hidden="true">←</span> All {section.title.toLowerCase()}</a>
+        <span class="dino__crumb-num">No. {String(dino.number).padStart(2, '0')} of {sorted.length}</span>
+      </nav>
+
+      <header class="dino-hero">
+        <div class="dino-hero__art">
+          <span class="dino-hero__sticker" aria-hidden="true">#{String(dino.number).padStart(2, '0')}</span>
+          <Image
+            src={modelImage(dino.slug)}
+            alt={dino.alt}
+            widths={[420, 700, 960]}
+            sizes="(max-width: 900px) 82vw, 480px"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+          {
+            dino.extraModel && (
+              <div class="dino-hero__twin">
+                <Image
+                  src={modelImage(dino.extraModel.image)}
+                  alt={dino.extraModel.alt}
+                  widths={[96, 160]}
+                  sizes="52px"
+                  loading="eager"
+                  decoding="async"
+                />
+                <span>{dino.extraModel.label}</span>
+              </div>
+            )
+          }
+        </div>
+
+        <div class="dino-hero__copy">
+          <div class="dino-hero__pills">
+            <span class="pill pill--diet">{dietEmoji(dino.diet)} {dino.diet}</span>
+            <span class="pill pill--era"><span class="dot" style={`background:${era.color}`}></span>{dino.period}</span>
+            <span class="pill pill--group">{dino.group}</span>
+          </div>
+
+          <h1 class="dino-hero__name">{dino.name}</h1>
+          <p class="dino-hero__sci"><em>{dino.scientificName}</em></p>
+
+          <dl class="dino-hero__words">
+            <div>
+              <dt>Say it</dt>
+              <dd>{dino.say}</dd>
+            </div>
+            <div>
+              <dt>Name means</dt>
+              <dd>“{dino.meaning}”</dd>
+            </div>
+          </dl>
+
+          {
+            !dino.isDinosaur && (
+              <p class="dino-hero__notdino">
+                <span aria-hidden="true">💡</span>
+                <span><strong>Not a true dinosaur.</strong> My group is <em>{dino.group}</em>.</span>
+              </p>
+            )
+          }
+
+          <blockquote class="dino-hero__bubble">
+            <span class="dino-hero__bubble-emoji" aria-hidden="true">💬</span>
+            <p>{dino.intro}</p>
+          </blockquote>
+        </div>
+      </header>
+
+      <section class="facts" aria-labelledby="facts-title">
+        <h2 id="facts-title" class="dino-subtitle"><span aria-hidden="true">🔎</span> Quick facts</h2>
+        <dl class="facts__grid">
+          <div class="fact">
+            <dt><span aria-hidden="true">🕰️</span> Lived when</dt>
+            <dd>{dino.lived}<small>{dino.period}</small></dd>
+          </div>
+          <div class="fact">
+            <dt><span aria-hidden="true">📍</span> Where</dt>
+            <dd>{dino.where}<small>Fossil finds</small></dd>
+          </div>
+          <div class="fact">
+            <dt><span aria-hidden="true">📏</span> Length</dt>
+            <dd>{dino.length}</dd>
+          </div>
+          <div class="fact">
+            <dt><span aria-hidden="true">⚖️</span> Weight</dt>
+            <dd>{dino.weight}</dd>
+          </div>
+          <div class="fact">
+            <dt><span aria-hidden="true">{dietEmoji(dino.diet)}</span> Diet</dt>
+            <dd>{dino.diet}{dino.dietNote && <small>{dino.dietNote}</small>}</dd>
+          </div>
+          <div class="fact">
+            <dt><span aria-hidden="true">🧬</span> Group</dt>
+            <dd>{dino.group}<small>{dino.isDinosaur ? 'True dinosaur' : 'Not a true dinosaur'}</small></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="wow" aria-labelledby="wow-title">
+        <h2 id="wow-title" class="dino-subtitle"><span aria-hidden="true">🤯</span> Wow facts</h2>
+        <div class="wow__grid">
+          {
+            dino.wowFacts.map((fact, i) => (
+              <article class={`wow-card wow-card--${(i % 5) + 1}`}>
+                <span class="wow-card__emoji" aria-hidden="true">{fact.emoji}</span>
+                <div>
+                  <h3>{fact.title}</h3>
+                  <p>{fact.text}</p>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="size" aria-labelledby="size-title">
+        <div class="size__card">
+          <span class="size__emoji" aria-hidden="true">📏</span>
+          <div>
+            <h2 id="size-title">How big was I?</h2>
+            <p class="size__lead">{dino.sizeCompare}</p>
+            <p class="size__fine">These comparisons are rough. Scientists’ estimates vary.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="real" aria-labelledby="real-title">
+        <div class="real__grid">
+          <figure class="real__figure">
+            <div class="real__frame">
+              <Image
+                src={refImage(dino.slug)}
+                alt={`Artwork showing ${dino.name} (${dino.scientificName})`}
+                widths={[480, 760, 1100]}
+                sizes="(max-width: 900px) 92vw, 540px"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="real__credit">
+              {ref.caption}. Art by <strong>{ref.author}</strong>, licensed under{' '}
+              {
+                ref.licenseUrl ? (
+                  <a href={ref.licenseUrl} target="_blank" rel="noopener noreferrer">{ref.license}</a>
+                ) : (
+                  ref.license
+                )
+              }. <a href={ref.sourceUrl} target="_blank" rel="noopener noreferrer">Source</a> ·{' '}
+              <a href={`/credits/#${dino.slug}`}>All credits</a>
+            </figcaption>
+          </figure>
+          <div class="real__copy">
+            <p class="eyebrow">Real-world picture</p>
+            <h2 id="real-title" class="section-title">Meet the real {dino.name}</h2>
+            <p class="real__text">
+              The real <strong>{dino.name}</strong> lived about {livedClean}. Scientists work out what it
+              looked like by studying fossils: bones, teeth, eggs and even skin impressions. New fossils
+              can change what they think, so there is always more to learn.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="time" aria-labelledby="time-title">
+        <div class="time__card">
+          <div class="time__head">
+            <div>
+              <p class="eyebrow">Where in time?</p>
+              <h2 id="time-title" class="section-title">{dino.period}</h2>
+            </div>
+            <p class="time__lived">{dino.lived}</p>
+          </div>
+          <div
+            class="timebar"
+            role="img"
+            aria-label={`Timeline of prehistoric periods, with the ${era.label} highlighted. ${dino.name} lived ${livedClean}.`}
+          >
+            {
+              segments.map((seg) => (
+                <span
+                  class:list={['timebar__seg', { 'is-active': seg.id === dino.era }]}
+                  style={`width:${seg.width}%;--sec:${seg.color};`}
+                />
+              ))
+            }
+          </div>
+          <div class="timebar__legend" aria-hidden="true">
+            {
+              segments.map((seg) => (
+                <span
+                  class:list={['timebar__tick', { 'is-active': seg.id === dino.era }]}
+                  style={`width:${seg.width}%`}
+                >
+                  {seg.label}
+                </span>
+              ))
+            }
+          </div>
+          <p class="time__caption">
+            The <strong>{era.label}</strong> lasted from {era.start} to {era.end} million years ago.
+          </p>
+        </div>
+      </section>
+
+      <footer class="dino__foot">
+        <section aria-labelledby="sources-title">
+          <h2 id="sources-title" class="dino__foot-title">Sources</h2>
+          <p class="dino__foot-lead">Read more from the experts:</p>
+          <ul class="sources">
+            {
+              dino.sources.map((source) => (
+                <li>
+                  <a href={source.url} target="_blank" rel="noopener noreferrer">
+                    {source.label} <span aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+        <section aria-labelledby="credits-title">
+          <h2 id="credits-title" class="dino__foot-title">Picture credits</h2>
+          <p class="dino__foot-lead">
+            Chibi model: NFCdex model render. Real-world picture: {ref.author}, {ref.license}.
+          </p>
+          <a class="text-link" href="/credits/">See all picture credits</a>
+        </section>
+      </footer>
+
+      <nav class="pager" aria-label="Previous and next dinosaur">
+        <a class="pager__card" href={`/${prev.section}/${prev.slug}/`}>
+          <span class="pager__dir"><span aria-hidden="true">←</span> Previous</span>
+          <span class="pager__name">{prev.name}</span>
+        </a>
+        <a class="pager__card pager__card--next" href={`/${next.section}/${next.slug}/`}>
+          <span class="pager__dir">Next <span aria-hidden="true">→</span></span>
+          <span class="pager__name">{next.name}</span>
+        </a>
+      </nav>
+
+      <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title" class="section-title">Keep exploring</h2>
+        <div class="dino-grid related__grid">
+          {related.map((item) => <DinoCard dino={item} />)}
+        </div>
+      </section>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .dino {
+    padding: clamp(1.25rem, 3vw, 2.25rem) 0 0;
+  }
+
+  .dino__crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: clamp(1rem, 2.5vw, 1.6rem);
+  }
+
+  .dino__crumbs a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 40px;
+    padding: 0.25rem 0.7rem 0.25rem 0.35rem;
+    border-radius: 999px;
+    font-weight: 750;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+  }
+
+  .dino__crumbs a:hover {
+    background: rgba(31, 42, 55, 0.08);
+  }
+
+  .dino__crumb-num {
+    color: var(--ink-soft);
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+  }
+
+  /* ---------- Hero ---------- */
+  .dino-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3.4rem);
+    padding-bottom: clamp(0.5rem, 2vw, 1rem);
+  }
+
+  .dino-hero__art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1 / 0.94;
+    padding: 6% 8%;
+    border: var(--border);
+    border-radius: var(--radius-xl);
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.38), transparent 55%), var(--tint);
+    box-shadow: var(--shadow-card);
+  }
+
+  .dino-hero__art::before {
+    content: '';
+    position: absolute;
+    inset: 14% 12% 11%;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+  }
+
+  .dino-hero__art img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    max-height: 440px;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 12px rgba(31, 42, 55, 0.16));
+    animation: floaty 5s ease-in-out infinite alternate;
+    --rot: 0deg;
+  }
+
+  .dino-hero__sticker {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    padding: 0.25rem 0.7rem;
+    border: var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: 0 3px 0 var(--ink);
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.85rem;
+    line-height: 1.3;
+    transform: rotate(-4deg);
+  }
+
+  .dino-hero__twin {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    max-width: calc(100% - 24px);
+    padding: 0.22rem 0.7rem 0.22rem 0.28rem;
+    border: var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: 0 3px 0 var(--ink);
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.74rem;
+    line-height: 1.2;
+  }
+
+  .dino-hero__twin img {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+  }
+
+  .dino-hero__pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1rem;
+  }
+
+  .pill--diet {
+    background: var(--sun-soft);
+  }
+
+  .pill--era {
+    background: var(--era-tint);
+  }
+
+  .pill--group {
+    max-width: 100%;
+    background: var(--surface);
+    white-space: normal;
+  }
+
+  .pill .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex: none;
+  }
+
+  .dino-hero__name {
+    font-size: clamp(2.15rem, 5.4vw, 4.5rem);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.025em;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  .dino-hero__sci {
+    margin-top: 0.45rem;
+    color: var(--ink-soft);
+    font-size: 1.08rem;
+    font-weight: 650;
+  }
+
+  .dino-hero__words {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin: 1.05rem 0 0;
+  }
+
+  .dino-hero__words > div {
+    padding: 0.45rem 0.85rem 0.5rem;
+    border: 2px solid rgba(31, 42, 55, 0.16);
+    border-radius: 16px;
+    background: var(--surface);
+  }
+
+  .dino-hero__words dt {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    line-height: 1.3;
+  }
+
+  .dino-hero__words dd {
+    margin: 0.1rem 0 0;
+    font-weight: 750;
+    font-size: 0.98rem;
+    line-height: 1.35;
+  }
+
+  .dino-hero__notdino {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    max-width: 46ch;
+    margin-top: 1rem;
+    padding: 0.6rem 0.85rem;
+    border: var(--border);
+    border-radius: 18px;
+    background: var(--coral-soft);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.5;
+    transform: rotate(-0.5deg);
+  }
+
+  .dino-hero__bubble {
+    position: relative;
+    margin: 1.1rem 0 0;
+    padding: 0.95rem 1.15rem 0.95rem 3.1rem;
+    border: var(--border);
+    border-radius: 22px 22px 22px 8px;
+    background: var(--surface);
+    box-shadow: 0 5px 0 rgba(31, 42, 55, 0.14);
+    font-size: 1.04rem;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .dino-hero__bubble-emoji {
+    position: absolute;
+    left: 0.95rem;
+    top: 0.95rem;
+    font-size: 1.35rem;
+    line-height: 1.2;
+  }
+
+  @media (max-width: 900px) {
+    .dino-hero {
+      grid-template-columns: 1fr;
+      gap: 1.6rem;
+    }
+
+    .dino-hero__art {
+      max-width: 560px;
+      width: 100%;
+      margin-inline: auto;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .dino-hero__art {
+      border-radius: 28px;
+      padding: 4% 6%;
+    }
+
+    .dino-hero__sticker {
+      top: 10px;
+      left: 10px;
+      font-size: 0.74rem;
+    }
+
+    .dino-hero__words > div {
+      flex: 1 1 100%;
+    }
+  }
+
+  /* ---------- Shared section bits ---------- */
+  .dino-subtitle {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 1.1rem;
+    font-size: clamp(1.65rem, 3vw, 2.15rem);
+    font-weight: 600;
+  }
+
+  .facts,
+  .wow,
+  .size,
+  .real,
+  .time {
+    margin-top: clamp(2.6rem, 5vw, 4rem);
+  }
+
+  /* ---------- Quick facts ---------- */
+  .facts__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.95rem;
+    margin: 0;
+  }
+
+  .fact {
+    padding: 1rem 1.1rem 1.05rem;
+    border: var(--border);
+    border-radius: 20px;
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .fact dt {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.76rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    line-height: 1.3;
+  }
+
+  .fact dd {
+    margin: 0.35rem 0 0;
+    font-weight: 800;
+    font-size: 1.04rem;
+    line-height: 1.35;
+  }
+
+  .fact small {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--ink-soft);
+    font-size: 0.8rem;
+    font-weight: 650;
+    line-height: 1.35;
+  }
+
+  @media (max-width: 900px) {
+    .facts__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 480px) {
+    .fact {
+      padding: 0.75rem 0.8rem 0.8rem;
+      border-radius: 16px;
+    }
+
+    .fact dt {
+      font-size: 0.66rem;
+    }
+
+    .fact dd {
+      font-size: 0.94rem;
+    }
+  }
+
+  /* ---------- Wow facts ---------- */
+  .wow__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .wow-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.95rem;
+    padding: 1.2rem 1.25rem;
+    border: var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .wow-card--1 {
+    background: var(--sun-soft);
+  }
+
+  .wow-card--2 {
+    background: var(--sky-soft);
+  }
+
+  .wow-card--3 {
+    background: var(--coral-soft);
+  }
+
+  .wow-card--4 {
+    background: var(--leaf-soft);
+  }
+
+  .wow-card--5 {
+    background: var(--rose-soft);
+  }
+
+  .wow-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .wow-card__emoji {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 54px;
+    height: 54px;
+    border: var(--border);
+    border-radius: 50%;
+    background: var(--surface);
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+
+  .wow-card h3 {
+    font-size: 1.28rem;
+    font-weight: 600;
+    line-height: 1.15;
+  }
+
+  .wow-card p {
+    margin-top: 0.35rem;
+    font-size: 0.98rem;
+    font-weight: 550;
+    line-height: 1.55;
+  }
+
+  @media (max-width: 760px) {
+    .wow__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .wow-card {
+      padding: 1rem;
+      gap: 0.8rem;
+    }
+
+    .wow-card__emoji {
+      width: 46px;
+      height: 46px;
+      font-size: 1.25rem;
+    }
+
+    .wow-card h3 {
+      font-size: 1.18rem;
+    }
+
+    .wow-card p {
+      font-size: 0.95rem;
+    }
+  }
+
+  /* ---------- Size ---------- */
+  .size__card {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: clamp(1.3rem, 3vw, 1.9rem) clamp(1.25rem, 3vw, 2rem);
+    border: var(--border);
+    border-radius: 28px;
+    background: var(--sun-soft);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .size__emoji {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 70px;
+    height: 70px;
+    border: var(--border);
+    border-radius: 50%;
+    background: var(--surface);
+    font-size: 2rem;
+    line-height: 1;
+    transform: rotate(-5deg);
+  }
+
+  .size__card h2 {
+    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+    font-weight: 600;
+  }
+
+  .size__lead {
+    margin-top: 0.3rem;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(1.05rem, 1.9vw, 1.32rem);
+    line-height: 1.35;
+  }
+
+  .size__fine {
+    margin-top: 0.4rem;
+    color: var(--ink-soft);
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  @media (max-width: 560px) {
+    .size__card {
+      align-items: flex-start;
+      border-radius: 22px;
+      gap: 0.9rem;
+    }
+
+    .size__emoji {
+      width: 48px;
+      height: 48px;
+      font-size: 1.35rem;
+    }
+  }
+
+  /* ---------- Real-world picture ---------- */
+  .real__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  .real__figure {
+    margin: 0;
+    min-width: 0;
+  }
+
+  .real__frame {
+    display: grid;
+    place-items: center;
+    padding: 0.7rem;
+    border: var(--border);
+    border-radius: 28px;
+    background: #fbf7ee;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .real__frame img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+    border-radius: 20px;
+  }
+
+  .real__credit {
+    margin-top: 0.65rem;
+    padding: 0 0.25rem;
+    color: var(--ink-soft);
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.55;
+  }
+
+  .real__credit a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .real__credit a:hover {
+    color: var(--ink);
+  }
+
+  .real__text {
+    margin-top: 0.85rem;
+    color: var(--ink-soft);
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.65;
+  }
+
+  .real__text strong {
+    color: var(--ink);
+  }
+
+  @media (max-width: 900px) {
+    .real__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .real__frame img {
+      max-height: 340px;
+    }
+  }
+
+  /* ---------- Time bar ---------- */
+  .time__card {
+    padding: clamp(1.3rem, 3vw, 1.9rem) clamp(1.2rem, 3vw, 2rem);
+    border: var(--border);
+    border-radius: 28px;
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .time__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.6rem 1.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .time__head .eyebrow {
+    margin-bottom: 0.35rem;
+  }
+
+  .time__lived {
+    padding: 0.42rem 0.9rem;
+    border: var(--border);
+    border-radius: 999px;
+    background: var(--era-tint);
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.95rem;
+    line-height: 1.2;
+  }
+
+  .timebar {
+    display: flex;
+    height: 28px;
+    overflow: hidden;
+    border: var(--border);
+    border-radius: 999px;
+    background: var(--paper);
+  }
+
+  .timebar__seg {
+    height: 100%;
+    background: var(--sec);
+    opacity: 0.32;
+  }
+
+  .timebar__seg + .timebar__seg {
+    border-left: 2px solid var(--ink);
+  }
+
+  .timebar__seg.is-active {
+    opacity: 1;
+  }
+
+  .timebar__legend {
+    display: flex;
+    margin-top: 0.5rem;
+  }
+
+  .timebar__tick {
+    display: flex;
+    justify-content: center;
+    padding: 0 0.15rem;
+    color: var(--ink-soft);
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.68rem;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    overflow: visible;
+  }
+
+  .timebar__tick.is-active {
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 0.8rem;
+  }
+
+  .time__caption {
+    margin-top: 0.8rem;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  .time__caption strong {
+    color: var(--ink);
+  }
+
+  @media (max-width: 620px) {
+    .timebar__tick:not(.is-active) {
+      font-size: 0;
+      overflow: hidden;
+    }
+
+    .timebar__tick.is-active {
+      padding: 0 0.3rem;
+    }
+  }
+
+  /* ---------- Foot: sources & credits ---------- */
+  .dino__foot {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.6rem 3rem;
+    margin-top: clamp(2.8rem, 5vw, 4rem);
+    padding-top: 1.7rem;
+    border-top: 2px dashed rgba(31, 42, 55, 0.18);
+  }
+
+  .dino__foot-title {
+    font-size: 1.32rem;
+    font-weight: 600;
+  }
+
+  .dino__foot-lead {
+    margin-top: 0.35rem;
+    color: var(--ink-soft);
+    font-size: 0.93rem;
+    font-weight: 600;
+    line-height: 1.55;
+  }
+
+  .sources {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+    margin: 0.6rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .sources a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    min-height: 40px;
+    font-size: 0.95rem;
+    font-weight: 750;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba(31, 42, 55, 0.28);
+  }
+
+  .sources a:hover {
+    text-decoration-color: var(--ink);
+  }
+
+  .dino__foot .text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    margin-top: 0.3rem;
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 760px) {
+    .dino__foot {
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+    }
+  }
+
+  /* ---------- Pager ---------- */
+  .pager {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin-top: clamp(2.6rem, 5vw, 3.6rem);
+  }
+
+  .pager__card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.85rem 1.2rem 0.95rem;
+    border: var(--border);
+    border-radius: 22px;
+    background: var(--surface);
+    box-shadow: 0 4px 0 rgba(31, 42, 55, 0.85);
+    text-decoration: none;
+    transition:
+      transform 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+
+  .pager__card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 0 rgba(31, 42, 55, 0.85);
+  }
+
+  .pager__card--next {
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  .pager__dir {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--ink-soft);
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .pager__name {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.22rem;
+    line-height: 1.15;
+  }
+
+  /* ---------- Related ---------- */
+  .related {
+    margin-top: clamp(3rem, 5vw, 4.2rem);
+  }
+
+  .related .section-title {
+    margin-bottom: 1.2rem;
+  }
+
+  .related__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  @media (max-width: 1000px) {
+    .related__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>

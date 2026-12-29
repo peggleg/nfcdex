@@ -1,0 +1,495 @@
+[
+  {
+    "number": 1,
+    "slug": "t-rex",
+    "name": "T-Rex",
+    "render": "01_trex.png",
+    "avg": [
+      120,
+      147,
+      124
+    ],
+    "h": 128,
+    "s": 11,
+    "l": 52
+  },
+  {
+    "number": 2,
+    "slug": "triceratops",
+    "name": "Triceratops",
+    "render": "02_triceratops.png",
+    "avg": [
+      111,
+      140,
+      158
+    ],
+    "h": 202,
+    "s": 19,
+    "l": 53
+  },
+  {
+    "number": 3,
+    "slug": "stegosaurus",
+    "name": "Stegosaurus",
+    "render": "03_stegosaurus.png",
+    "avg": [
+      174,
+      156,
+      114
+    ],
+    "h": 42,
+    "s": 27,
+    "l": 57
+  },
+  {
+    "number": 4,
+    "slug": "brachiosaurus",
+    "name": "Brachiosaurus",
+    "render": "04_brachiosaurus.png",
+    "avg": [
+      153,
+      165,
+      154
+    ],
+    "h": 125,
+    "s": 6,
+    "l": 62
+  },
+  {
+    "number": 5,
+    "slug": "ankylosaurus",
+    "name": "Ankylosaurus",
+    "render": "05_ankylosaurus.png",
+    "avg": [
+      153,
+      132,
+      115
+    ],
+    "h": 27,
+    "s": 15,
+    "l": 53
+  },
+  {
+    "number": 6,
+    "slug": "velociraptor",
+    "name": "Velociraptor",
+    "render": "25_velociraptor_v4.png",
+    "avg": [
+      88,
+      147,
+      148
+    ],
+    "h": 181,
+    "s": 26,
+    "l": 46,
+    "extraRenders": [
+      "06_velociraptor.png"
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "spinosaurus",
+    "name": "Spinosaurus",
+    "render": "07_spinosaurus.png",
+    "avg": [
+      100,
+      143,
+      150
+    ],
+    "h": 189,
+    "s": 20,
+    "l": 49
+  },
+  {
+    "number": 8,
+    "slug": "parasaurolophus",
+    "name": "Parasaurolophus",
+    "render": "08_parasaurolophus.png",
+    "avg": [
+      150,
+      157,
+      133
+    ],
+    "h": 78,
+    "s": 11,
+    "l": 57
+  },
+  {
+    "number": 9,
+    "slug": "pteranodon",
+    "name": "Pteranodon",
+    "render": "09_pteranodon.png",
+    "avg": [
+      168,
+      125,
+      118
+    ],
+    "h": 8,
+    "s": 22,
+    "l": 56
+  },
+  {
+    "number": 10,
+    "slug": "plesiosaurus",
+    "name": "Plesiosaurus",
+    "render": "10_plesiosaurus.png",
+    "avg": [
+      124,
+      154,
+      166
+    ],
+    "h": 198,
+    "s": 19,
+    "l": 57
+  },
+  {
+    "number": 11,
+    "slug": "pachycephalosaurus",
+    "name": "Pachycephalosaurus",
+    "render": "11_pachycephalosaurus.png",
+    "avg": [
+      169,
+      151,
+      134
+    ],
+    "h": 29,
+    "s": 17,
+    "l": 59
+  },
+  {
+    "number": 12,
+    "slug": "dilophosaurus",
+    "name": "Dilophosaurus",
+    "render": "12_dilophosaurus.png",
+    "avg": [
+      148,
+      131,
+      159
+    ],
+    "h": 277,
+    "s": 12,
+    "l": 57
+  },
+  {
+    "number": 13,
+    "slug": "carnotaurus",
+    "name": "Carnotaurus",
+    "render": "13_carnotaurus.png",
+    "avg": [
+      168,
+      115,
+      105
+    ],
+    "h": 9,
+    "s": 26,
+    "l": 53
+  },
+  {
+    "number": 14,
+    "slug": "therizinosaurus",
+    "name": "Therizinosaurus",
+    "render": "14_therizinosaurus.png",
+    "avg": [
+      133,
+      154,
+      150
+    ],
+    "h": 170,
+    "s": 9,
+    "l": 56
+  },
+  {
+    "number": 15,
+    "slug": "iguanodon",
+    "name": "Iguanodon",
+    "render": "15_iguanodon.png",
+    "avg": [
+      140,
+      147,
+      123
+    ],
+    "h": 77,
+    "s": 10,
+    "l": 53
+  },
+  {
+    "number": 16,
+    "slug": "allosaurus",
+    "name": "Allosaurus",
+    "render": "16_allosaurus.png",
+    "avg": [
+      117,
+      137,
+      160
+    ],
+    "h": 211,
+    "s": 18,
+    "l": 54
+  },
+  {
+    "number": 17,
+    "slug": "diplodocus",
+    "name": "Diplodocus",
+    "render": "17_diplodocus.png",
+    "avg": [
+      172,
+      148,
+      129
+    ],
+    "h": 26,
+    "s": 20,
+    "l": 59
+  },
+  {
+    "number": 18,
+    "slug": "kentrosaurus",
+    "name": "Kentrosaurus",
+    "render": "18_kentrosaurus.png",
+    "avg": [
+      171,
+      129,
+      120
+    ],
+    "h": 11,
+    "s": 23,
+    "l": 57
+  },
+  {
+    "number": 19,
+    "slug": "styracosaurus",
+    "name": "Styracosaurus",
+    "render": "19_styracosaurus.png",
+    "avg": [
+      148,
+      111,
+      134
+    ],
+    "h": 324,
+    "s": 15,
+    "l": 51
+  },
+  {
+    "number": 20,
+    "slug": "corythosaurus",
+    "name": "Corythosaurus",
+    "render": "20_corythosaurus.png",
+    "avg": [
+      145,
+      167,
+      159
+    ],
+    "h": 156,
+    "s": 11,
+    "l": 61
+  },
+  {
+    "number": 21,
+    "slug": "mosasaurus",
+    "name": "Mosasaurus",
+    "render": "21_mosasaurus.png",
+    "avg": [
+      93,
+      131,
+      142
+    ],
+    "h": 193,
+    "s": 21,
+    "l": 46
+  },
+  {
+    "number": 22,
+    "slug": "ichthyosaurus",
+    "name": "Ichthyosaurus",
+    "render": "22_ichthyosaurus.png",
+    "avg": [
+      150,
+      165,
+      175
+    ],
+    "h": 204,
+    "s": 13,
+    "l": 64
+  },
+  {
+    "number": 23,
+    "slug": "archaeopteryx",
+    "name": "Archaeopteryx",
+    "render": "23_archaeopteryx.png",
+    "avg": [
+      175,
+      154,
+      115
+    ],
+    "h": 39,
+    "s": 27,
+    "l": 57
+  },
+  {
+    "number": 24,
+    "slug": "dimetrodon",
+    "name": "Dimetrodon",
+    "render": "24_dimetrodon.png",
+    "avg": [
+      120,
+      124,
+      129
+    ],
+    "h": 215,
+    "s": 4,
+    "l": 49
+  },
+  {
+    "number": 25,
+    "slug": "quetzalcoatlus",
+    "name": "Quetzalcoatlus",
+    "render": "26_quetzalcoatlus.png",
+    "avg": [
+      168,
+      131,
+      102
+    ],
+    "h": 26,
+    "s": 28,
+    "l": 53
+  },
+  {
+    "number": 26,
+    "slug": "baryonyx",
+    "name": "Baryonyx",
+    "render": "27_baryonyx.png",
+    "avg": [
+      120,
+      148,
+      156
+    ],
+    "h": 194,
+    "s": 16,
+    "l": 54
+  },
+  {
+    "number": 27,
+    "slug": "ceratosaurus",
+    "name": "Ceratosaurus",
+    "render": "28_ceratosaurus.png",
+    "avg": [
+      169,
+      106,
+      101
+    ],
+    "h": 5,
+    "s": 28,
+    "l": 53
+  },
+  {
+    "number": 28,
+    "slug": "amargasaurus",
+    "name": "Amargasaurus",
+    "render": "29_amargasaurus.png",
+    "avg": [
+      136,
+      132,
+      158
+    ],
+    "h": 249,
+    "s": 12,
+    "l": 57
+  },
+  {
+    "number": 29,
+    "slug": "protostega",
+    "name": "Protostega",
+    "render": "30_protostega.png",
+    "avg": [
+      122,
+      145,
+      133
+    ],
+    "h": 149,
+    "s": 10,
+    "l": 52
+  },
+  {
+    "number": 30,
+    "slug": "deinosuchus",
+    "name": "Deinosuchus",
+    "render": "31_deinosuchus.png",
+    "avg": [
+      123,
+      131,
+      101
+    ],
+    "h": 77,
+    "s": 13,
+    "l": 46
+  },
+  {
+    "number": 31,
+    "slug": "dunkleosteus",
+    "name": "Dunkleosteus",
+    "render": "32_dunkleosteus.png",
+    "avg": [
+      102,
+      121,
+      129
+    ],
+    "h": 199,
+    "s": 12,
+    "l": 45
+  },
+  {
+    "number": 32,
+    "slug": "coelophysis",
+    "name": "Coelophysis",
+    "render": "33_coelophysis.png",
+    "avg": [
+      175,
+      150,
+      150
+    ],
+    "h": 2,
+    "s": 14,
+    "l": 64
+  },
+  {
+    "number": 33,
+    "slug": "oviraptor",
+    "name": "Oviraptor",
+    "render": "34_oviraptor.png",
+    "avg": [
+      166,
+      120,
+      137
+    ],
+    "h": 338,
+    "s": 20,
+    "l": 56
+  },
+  {
+    "number": 34,
+    "slug": "pachyrhinosaurus",
+    "name": "Pachyrhinosaurus",
+    "render": "35_pachyrhinosaurus.png",
+    "avg": [
+      172,
+      154,
+      115
+    ],
+    "h": 41,
+    "s": 25,
+    "l": 56
+  },
+  {
+    "number": 35,
+    "slug": "titanoboa",
+    "name": "Titanoboa",
+    "render": "36_titanoboa.png",
+    "avg": [
+      91,
+      147,
+      126
+    ],
+    "h": 157,
+    "s": 23,
+    "l": 47
+  }
+]

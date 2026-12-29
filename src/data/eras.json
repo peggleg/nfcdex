@@ -1,0 +1,8 @@
+[
+  { "id": "devonian", "label": "Devonian", "start": 419, "end": 359, "color": "#3D7D92", "tint": "#DCEEF3" },
+  { "id": "permian", "label": "Permian", "start": 299, "end": 252, "color": "#A6553B", "tint": "#F6E0D7" },
+  { "id": "triassic", "label": "Triassic", "start": 252, "end": 201, "color": "#D0762C", "tint": "#FBE7D2" },
+  { "id": "jurassic", "label": "Jurassic", "start": 201, "end": 145, "color": "#3E8E57", "tint": "#DCF0E2" },
+  { "id": "cretaceous", "label": "Cretaceous", "start": 145, "end": 66, "color": "#2E86AB", "tint": "#DCEFF6" },
+  { "id": "paleocene", "label": "Paleocene", "start": 66, "end": 56, "color": "#B58524", "tint": "#F7EBCF" }
+]

@@ -1,0 +1,22 @@
+---
+import Logo from './Logo.astro';
+
+interface Props {
+  active?: 'home' | 'dinos' | 'credits';
+}
+const { active } = Astro.props;
+---
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="/" aria-label="NFCdex home">
+      <Logo class="brand__mark" />
+      <span>nfcdex</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/dinos/" aria-current={active === 'dinos' ? 'page' : undefined}>Dinosaurs</a>
+      <a href="/#how-it-works" class="nav-hide-sm">How it works</a>
+      <a href="/credits/" aria-current={active === 'credits' ? 'page' : undefined}>Credits</a>
+    </nav>
+  </div>
+</header>

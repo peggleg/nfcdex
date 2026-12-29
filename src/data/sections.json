@@ -1,0 +1,10 @@
+{
+  "dinos": {
+    "slug": "dinos",
+    "title": "Dinosaurs",
+    "collection": "Collection 01",
+    "headline": "Meet the Dinosaurs",
+    "blurb": "35 prehistoric animals, from tiny feathery hunters to towering plant-eaters. Most are true dinosaurs. A few are famous neighbours that lived alongside them. Tap a picture to open its page.",
+    "emoji": "🦕"
+  }
+}
