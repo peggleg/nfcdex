@@ -5,6 +5,9 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Content-Signal: search=yes, ai-input=yes, ai-train=no
 
+/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </openapi.json>; rel="service-desc"; type="application/json", </llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"
+
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
@@ -14,6 +17,22 @@
 /api/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/.well-known/agent-skills/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/openapi.json
+  Cache-Control: public, max-age=3600
+
+/status.json
+  Cache-Control: public, max-age=300
 
 /*.md
   Content-Type: text/markdown; charset=utf-8

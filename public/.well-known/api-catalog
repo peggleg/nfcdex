@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://nfcdex.com/api/dinos.json",
+      "service-desc": [
+        {
+          "href": "https://nfcdex.com/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://nfcdex.com/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://nfcdex.com/status.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

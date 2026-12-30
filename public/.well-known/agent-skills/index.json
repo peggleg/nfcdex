@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "nfcdex-dinosaurs",
+      "type": "skill-md",
+      "description": "Look up kid-friendly, sourced facts about the 35 prehistoric animals in the NFCdex collection (T-Rex, Triceratops, Stegosaurus, Velociraptor, Pteranodon, Mosasaurus and more) using NFCdex's public JSON API. Use when someone asks about an NFCdex model, an NFC tag, or one of the animals in the collection. No authentication is required.",
+      "url": "/.well-known/agent-skills/nfcdex/SKILL.md",
+      "digest": "sha256:04932137ef23e8b4ea2b8576d5da33e53ad32d72a290bf3023dce9cd2a3f0748"
+    }
+  ]
+}

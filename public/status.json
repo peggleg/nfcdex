@@ -1,0 +1,6 @@
+{
+  "status": "ok",
+  "service": "NFCdex API",
+  "description": "NFCdex is a static site. The JSON API is pre-built at deploy time and served as static files from Cloudflare's network, so there is no application server to go down.",
+  "platformStatus": "https://www.cloudflarestatus.com/"
+}
