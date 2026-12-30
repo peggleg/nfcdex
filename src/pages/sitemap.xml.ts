@@ -6,6 +6,7 @@ export const GET: APIRoute = ({ site }) => {
   const paths = [
     '/',
     '/credits/',
+    '/cookies/',
     ...Object.keys(sections).map((slug) => `/${slug}/`),
     ...dinos.map((d) => `/${d.section}/${d.slug}/`),
   ];
