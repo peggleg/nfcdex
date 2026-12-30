@@ -623,6 +623,17 @@ button {
   border-bottom-color: var(--sun);
 }
 
+.site-footer__nav a.site-footer__coffee {
+  gap: 0.45rem;
+}
+
+.site-footer__coffee-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: #ffdd00;
+}
+
 .site-footer__bottom {
   display: flex;
   flex-wrap: wrap;
