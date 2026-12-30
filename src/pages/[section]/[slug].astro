@@ -52,7 +52,13 @@ const pageTitle = `${dino.name} (${dino.scientificName}) | NFCdex`;
 const sectionHref = `/${section.slug}/`;
 ---
 
-<BaseLayout title={pageTitle} description={description} active="dinos" type="article">
+<BaseLayout
+  title={pageTitle}
+  description={description}
+  active="dinos"
+  type="article"
+  markdownUrl={`/${dino.section}/${dino.slug}.md`}
+>
   <article
     class="dino"
     style={`--tint:${swatch.tint};--pop:${swatch.pop};--deep:${swatch.deep};--era:${era.color};--era-tint:${era.tint};`}
