@@ -12,6 +12,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "node scripts/validate-data.mjs",
+    "check:agent": "node scripts/check-agent-readiness.mjs",
     "test": "node --test tests/"
   },
   "dependencies": {

@@ -12,6 +12,7 @@ interface Props {
   active?: 'home' | 'dinos' | 'credits';
   image?: string;
   type?: string;
+  markdownUrl?: string;
 }
 
 const {
@@ -20,6 +21,7 @@ const {
   active,
   image = '/og-image.png',
   type = 'website',
+  markdownUrl,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
@@ -34,6 +36,8 @@ const ogImage = new URL(image, SITE.url).href;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {markdownUrl && <link rel="alternate" type="text/markdown" href={markdownUrl} />}
+    <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <meta name="theme-color" content="#FFF7E8" />
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

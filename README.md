@@ -28,8 +28,9 @@ npm install
 npm run dev       # local dev server
 npm run build     # static build in dist/
 npm run preview   # preview the production build
-npm run check     # validate content, credits, images and sources
-npm test          # data tests (node:test)
+npm run check       # validate content, credits, images and sources
+npm test            # data and agent-readiness tests (node:test)
+npm run check:agent # after build: verify Markdown/llms files, robots and headers
 ```
 
 ## Project map
@@ -91,6 +92,16 @@ The site is section-driven. A new collection (e.g. animals, robots, vehicles) is
 - **Chibi model renders:** © NFCdex (our own renders).
 - **Real-world pictures:** openly licensed artworks from Wikimedia Commons (only public domain / CC0 / CC BY / CC BY-SA, never NC or ND). Each file's title, author, licence, licence URL and source page live in `src/data/references.json`. Credits are shown on every dino page and collected at `/credits/`.
 - Facts cite their sources on each page (Natural History Museum Dino Directory, Smithsonian Ocean, Wikipedia).
+
+## Agent readiness
+
+- `public/robots.txt` declares the Content Signals policy (`search=yes, ai-input=yes, ai-train=no`) and explicit AI crawler groups: AI search and assistant crawlers (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Perplexity-User`) are allowed, model training crawlers (`GPTBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`, `Amazonbot`, `Bytespider`, `CCBot`, `meta-externalagent`) are disallowed.
+- `public/_headers` repeats `Content-Signal: search=yes, ai-input=yes, ai-train=no` on every response and serves `.md` files as `text/markdown; charset=utf-8`.
+- Static Markdown versions are generated at build time: `/index.md`, `/dinos.md`, `/dinos/<slug>.md` (35 pages), `/credits.md`, plus `/llms.txt` and `/llms-full.txt`.
+- Every HTML page links its Markdown alternate (`<link rel="alternate" type="text/markdown">`) and `/llms.txt` (`<link rel="alternate" type="text/plain">`).
+- Cloudflare's Markdown for Agents toggle (content negotiation for `Accept: text/markdown`) is available on Pro and higher plans. On the Free plan these static Markdown files are the fallback: they help agents and are linked from `llms.txt`, but they do not satisfy the `Accept: text/markdown` negotiation check.
+- Content Signals and robots.txt rules are preferences, not enforcement. Use Cloudflare AI Crawl Control to block training crawlers if you need that enforced. If you enable Bot Preference Sync there, remove the duplicate AI crawler groups from `public/robots.txt` so Cloudflare does not prepend a second managed policy.
+- After `npm run build`, run `npm run check:agent` to verify the robots/header directives, all 35 Markdown pages, `llms.txt`, alternate links and the HTML-only sitemap.
 
 ## Deploy to Cloudflare Pages
 
