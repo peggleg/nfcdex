@@ -8,7 +8,7 @@ Each NFCdex model has an NFC tag in its base that opens its dinosaur's page, for
 
 - 35 pages under `/dinos/<slug>/` (35 prehistoric animals). The classic and feathered Velociraptor models are two products that share one page: both tags point to `/dinos/velociraptor/`.
 - A searchable, filterable collection page at `/dinos/` (diet + time period filters, "Surprise me!").
-- A home page explaining how the NFC tap works, a 404 page and a full picture-credits page at `/credits/`.
+- A home page explaining how the NFC tap works, a 404 page, a full picture-credits page at `/credits/` and a plain-language cookies page at `/cookies/`.
 - Static JSON for future mobile apps: `/api/dinos.json` and `/api/dinos/<slug>.json` (CORS-enabled).
 - PWA basics: web manifest, icons and theme colour.
 
@@ -29,7 +29,7 @@ npm run dev       # local dev server
 npm run build     # static build in dist/
 npm run preview   # preview the production build
 npm run check       # validate content, credits, images and sources
-npm test            # data and agent-readiness tests (node:test)
+npm test            # data, consent and agent-readiness tests (node:test)
 npm run check:agent # after build: verify Markdown/llms files, robots and headers
 ```
 
@@ -48,14 +48,16 @@ src/
     eras.json              # timeline eras (Devonian → Paleocene)
     colors.json            # tint palette derived from each model render
     model-map.json         # source manifest copy (number ↔ slug ↔ render file)
-  layouts/BaseLayout.astro # head/meta/OG tags, header, footer
+  layouts/BaseLayout.astro # head/meta/OG tags, consent-aware GTM loader, header, footer, banner
   lib/content.ts           # typed data access + helpers + API shape
   lib/images.ts            # asset lookup by slug
+  scripts/consent.ts       # cookie banner logic (accept, reject, withdraw)
   pages/
     index.astro            # home
     [section]/index.astro  # /dinos/ collection + filters
     [section]/[slug].astro # /dinos/t-rex/ detail page
     credits.astro          # /credits/
+    cookies.astro          # /cookies/ privacy and cookie info
     404.astro              # fun 404 page
     api/                   # /api/dinos.json + /api/dinos/<slug>.json
     sitemap.xml.ts         # /sitemap.xml
@@ -92,6 +94,14 @@ The site is section-driven. A new collection (e.g. animals, robots, vehicles) is
 - **Chibi model renders:** © NFCdex (our own renders).
 - **Real-world pictures:** openly licensed artworks from Wikimedia Commons (only public domain / CC0 / CC BY / CC BY-SA, never NC or ND). Each file's title, author, licence, licence URL and source page live in `src/data/references.json`. Credits are shown on every dino page and collected at `/credits/`.
 - Facts cite their sources on each page (Natural History Museum Dino Directory, Smithsonian Ocean, Wikipedia).
+
+## Analytics and consent
+
+- Google Tag Manager container `GTM-5RS6V49H` is only loaded after the visitor clicks **Yes, count my visits**. Nothing is requested from `googletagmanager.com` or Google Analytics before that; rejecting or ignoring the banner keeps the page analytics-free.
+- `BaseLayout.astro` sets Google Consent Mode v2 defaults (`ad_storage`, `ad_user_data`, `ad_personalization` always denied; `analytics_storage` granted only when a stored choice says yes) before loading GTM, and reads the stored choice from `localStorage` under `nfcdex-consent` (version `1`).
+- The banner shows once to every visitor (no geo-gating, since that would need a server). Accept and Reject are the same size, the banner does not steal focus on first load, and **Cookie settings** in the footer or on `/cookies/` reopens it. Switching from Yes to No clears `_ga*` cookies and reloads the page without GTM.
+- The GTM container is expected to contain only GA4 page view and scroll tracking, matching the copy on `/cookies/`. If you add tags or change what is measured, update the banner and `/cookies/` copy, and bump `CONSENT_VERSION` (and the inline version check in `BaseLayout.astro`) so visitors are asked again.
+- `tests/consent.test.mjs` guards the static wiring. For behavioural checks (no analytics requests before consent, GTM loads after Accept, withdrawal clears cookies), use browser devtools or a Playwright script against `npm run preview`.
 
 ## Agent readiness
 

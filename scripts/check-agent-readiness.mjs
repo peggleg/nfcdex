@@ -148,10 +148,12 @@ for (const [htmlRel, mdHref] of [
   if (!html.includes(`href="${mdHref}"`)) fail(`${htmlRel}: markdown alternate href should be ${mdHref}`);
 }
 
+if (!exists('cookies/index.html')) fail('missing dist/cookies/index.html');
+
 // HTML sitemap should stay HTML-only
 const sitemap = readDist('sitemap.xml');
 const locs = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-if (locs.length !== 38) fail(`sitemap should have 38 HTML URLs, found ${locs.length}`);
+if (locs.length !== 39) fail(`sitemap should have 39 HTML URLs, found ${locs.length}`);
 if (locs.some((l) => /\.(md|txt)$/.test(l))) fail('sitemap should only list HTML pages');
 if (locs.some((l) => !l.startsWith('https://nfcdex.com/'))) fail('sitemap has a non-production URL');
 

@@ -61,12 +61,31 @@ const ogImage = new URL(image, SITE.url).href;
     <meta name="twitter:image" content={ogImage} />
     <link rel="sitemap" href="/sitemap.xml" />
 
-    <!-- Google Tag Manager -->
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-5RS6V49H"></script>
+    <!-- Consent-aware Google Tag Manager loader. GTM only loads after analytics consent. -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+      (function () {
+        var analytics = false;
+        try {
+          var saved = JSON.parse(localStorage.getItem('nfcdex-consent') || 'null');
+          analytics = !!(saved && saved.version === 1 && saved.analytics === true);
+        } catch (e) {}
+        gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: analytics ? 'granted' : 'denied'
+        });
+        gtag('js', new Date());
+        if (analytics) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5RS6V49H';
+          s.setAttribute('data-nfcdex-gtm', 'true');
+          document.head.appendChild(s);
+        }
+      })();
     </script>
     <!-- End Google Tag Manager -->
   </head>
@@ -77,8 +96,28 @@ const ogImage = new URL(image, SITE.url).href;
       <slot />
     </main>
     <Footer />
+
+    <aside class="consent" id="consent-banner" aria-labelledby="consent-title" hidden>
+      <div class="consent__inner">
+        <div class="consent__copy">
+          <h2 class="consent__title" id="consent-title" tabindex="-1">Help us count dinosaur visits?</h2>
+          <p class="consent__status" id="consent-status" hidden></p>
+          <p class="consent__text">
+            We'd like to use Google Analytics to see which pages people open and how far they scroll.
+            That sets cookies and sends data to Google. It only runs if you say yes. No ads, no selling data.{' '}
+            <a class="consent__link" href="/cookies/">What this means</a>
+          </p>
+        </div>
+        <div class="consent__actions">
+          <button type="button" class="btn btn--primary consent__btn" id="consent-accept">Yes, count my visits</button>
+          <button type="button" class="btn consent__btn" id="consent-reject">No thanks</button>
+        </div>
+      </div>
+    </aside>
+
     <script>
       import '../scripts/agent-tools';
+      import '../scripts/consent';
     </script>
   </body>
 </html>
