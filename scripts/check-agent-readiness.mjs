@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,6 +29,76 @@ if (!robots.includes('Sitemap: https://nfcdex.com/sitemap.xml')) fail('robots.tx
 const headers = readDist('_headers');
 if (!headers.includes('Content-Signal: search=yes, ai-input=yes, ai-train=no')) fail('_headers missing Content-Signal header');
 if (!headers.includes('text/markdown; charset=utf-8')) fail('_headers missing Markdown Content-Type rule');
+for (const rel of ['api-catalog', 'service-desc', 'describedby', 'alternate']) {
+  if (!headers.includes(`rel="${rel}"`)) fail(`_headers missing Link rel="${rel}"`);
+}
+if (!headers.includes('Content-Type: application/linkset+json')) fail('_headers missing api-catalog Content-Type');
+
+// Technical groundwork files
+for (const rel of [
+  '.well-known/api-catalog',
+  '.well-known/agent-skills/index.json',
+  '.well-known/agent-skills/nfcdex/SKILL.md',
+  'openapi.json',
+  'status.json',
+  'auth.md',
+]) {
+  if (!exists(rel)) fail(`missing dist/${rel}`);
+}
+
+if (exists('.well-known/api-catalog')) {
+  try {
+    const catalog = JSON.parse(readDist('.well-known/api-catalog'));
+    const entry = catalog.linkset?.[0];
+    if (!entry || !Array.isArray(catalog.linkset)) fail('api-catalog: missing linkset array');
+    else {
+      if (entry.anchor !== 'https://nfcdex.com/api/dinos.json') fail('api-catalog: unexpected anchor');
+      for (const rel of ['service-desc', 'service-doc', 'status']) {
+        if (!Array.isArray(entry[rel]) || !entry[rel][0]?.href) fail(`api-catalog: missing ${rel} link`);
+      }
+    }
+  } catch (e) {
+    fail(`api-catalog is not valid JSON: ${e}`);
+  }
+}
+
+if (exists('.well-known/agent-skills/index.json')) {
+  try {
+    const index = JSON.parse(readDist('.well-known/agent-skills/index.json'));
+    if (index.$schema !== 'https://schemas.agentskills.io/discovery/0.2.0/schema.json') fail('agent-skills: wrong $schema');
+    const skill = index.skills?.[0];
+    if (!skill) fail('agent-skills: no skills listed');
+    else if (skill.url !== '/.well-known/agent-skills/nfcdex/SKILL.md') fail('agent-skills: unexpected skill url');
+    else if (exists('.well-known/agent-skills/nfcdex/SKILL.md')) {
+      const bytes = fs.readFileSync(path.join(dist, '.well-known/agent-skills/nfcdex/SKILL.md'));
+      const digest = 'sha256:' + crypto.createHash('sha256').update(bytes).digest('hex');
+      if (skill.digest !== digest) fail('agent-skills: digest does not match SKILL.md bytes');
+      if (!bytes.toString('utf8').includes(skill.description)) fail('agent-skills: description does not match SKILL.md');
+    }
+  } catch (e) {
+    fail(`agent-skills index is not valid JSON: ${e}`);
+  }
+}
+
+if (exists('openapi.json')) {
+  try {
+    const api = JSON.parse(readDist('openapi.json'));
+    if (!String(api.openapi || '').startsWith('3.1')) fail('openapi.json: expected OpenAPI 3.1');
+    if (!api.paths?.['/api/dinos.json']?.get || !api.paths?.['/api/dinos/{slug}.json']?.get) fail('openapi.json: missing API paths');
+    if (!api.components?.schemas?.DinoDetail) fail('openapi.json: missing DinoDetail schema');
+  } catch (e) {
+    fail(`openapi.json is not valid JSON: ${e}`);
+  }
+}
+
+if (exists('auth.md') && !/^# auth\.md/.test(readDist('auth.md'))) fail('auth.md: missing H1 with auth.md');
+if (exists('status.json')) {
+  try {
+    if (JSON.parse(readDist('status.json')).status !== 'ok') fail('status.json: status should be ok');
+  } catch (e) {
+    fail(`status.json is not valid JSON: ${e}`);
+  }
+}
 
 // Markdown + LLM files
 for (const rel of ['index.md', 'dinos.md', 'credits.md', 'llms.txt', 'llms-full.txt']) {
@@ -85,7 +156,7 @@ if (locs.some((l) => /\.(md|txt)$/.test(l))) fail('sitemap should only list HTML
 if (locs.some((l) => !l.startsWith('https://nfcdex.com/'))) fail('sitemap has a non-production URL');
 
 if (problems.length === 0) {
-  console.log(`Agent readiness files OK: robots + headers, 35 dino Markdown pages, index/section/credits Markdown, llms.txt, llms-full.txt, alternate links and ${locs.length}-URL HTML sitemap.`);
+  console.log(`Agent readiness files OK: robots + headers, API catalog + OpenAPI, Agent Skill + digest, auth.md + status.json, 35 dino Markdown pages, index/section/credits Markdown, llms.txt, llms-full.txt, alternate links and ${locs.length}-URL HTML sitemap.`);
 } else {
   console.error(`Agent readiness check failed (${problems.length}):\n- ${problems.join('\n- ')}`);
   process.exit(1);
