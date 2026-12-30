@@ -109,7 +109,7 @@ Then:
 1. In the Pages project, go to **Custom domains** and add `nfcdex.com` (and `www.nfcdex.com` if you want the www address to exist). Cloudflare creates the DNS records automatically because the domain is a zone on the same account.
 2. Redirect `www` to the apex with a zone-level Redirect Rule (**Rules > Redirect Rules > Create rule**): hostname equals `www.nfcdex.com` → 301 to `https://nfcdex.com`, keeping path and query. Pages `_redirects` cannot do domain-level redirects, which is why this lives in the zone.
 3. Enable **Always Use HTTPS** (and optionally HSTS / DNSSEC in the Cloudflare dashboard).
-4. That's it. `public/_headers` sets basic security headers, immutable caching for `/_astro/*`, a week's cache for `/images/*`, and CORS for `/api/*`.
+4. That's it. `public/_headers` sets basic security headers, immutable caching for `/_astro/*`, a 30-day browser cache for `/images/*`, and CORS plus a one-hour browser cache with `stale-while-revalidate` for `/api/*`. HTML keeps the platform default (`max-age=0, must-revalidate`) so deploys show up immediately. To make the static JSON endpoints serve as CDN cache hits at the zone edge, add a Cloudflare Cache Rule for `/api/*`: Eligible for cache, Edge TTL override 1 hour, Browser TTL respect origin, and ignore query string in the cache key. No Worker or Pages Function runs for any of these requests, so they do not use Workers request quota.
 
 Tag URLs to write: `https://nfcdex.com/dinos/<slug>/` (with trailing slash). Write tags only once the production URL is live.
 
